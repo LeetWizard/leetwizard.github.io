@@ -1,4 +1,692 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+
+Wistful Sphinx removed.
+
+Expedition Chaperone
+
+Wrathful Rebuttal
+
+Utopist Guide
+
+Oxidaat's Disciple
+
+Rapid Burnout
+
+Devious Tremorlisk
+
+Azoren Liason
+
+Obsess Over Secrets
+
+Sanguine Temper
+
+Aggressive Terraforming
+
+Consult
+
+Whispering Ancient
+
+Cascading Thoughts
+
+Reclaimer's Revenge
+
+Absorbing Information
+
+Stoneshroud Wurm
+
+Tyrant of Nowhere
+
+Caravan Sage
+
+Hand of the Azoren
+
+Superego Agent
+
+Distorted Witness
+
+Bolt from the Blue
+
+Sensate Ceremony
+
+Tactician Exemplar
+
+Isolated Scholar
+
+Umwelder Artisan
+
+Artisan of Whims
+
+Instinctual Strike
+
+Pledged Apothecary
+
+Adrift Moonfish
+
+Obliged Beyond Death
+
+Impulsive Twitcher
+
+Resolute Spellbreaker
+
+Emblem of Everywhere
+
+Orderly Provost
+
+Skeletal Repurposing
+
+Fervent Outcast
+
+Query Guardian
+
+Flow Sculptor
+
+Invoke the Forbidden
+
+Scitoran Overseer
+
+Wonders of the World
+
+All for Naught
+
+Indulgent Beholder
+
+Pain Rewiring
+
+March to Paradise
+
+Spirit's Duty
+
+Deft Deflection
+
+Rehabilitation Vault
+
+Forced Perspective
+
+Petty Necromancy
+
+Manifested Bugbear
+
+Desert's Claim
+
+Reflect Inwards
+
+Leave to the Sands
+
+Desert Packmaster
+
+Offcut of Derukoskai
+
+Life Flashes, Death Lingers
+
+Masks on Blank Canvas
+
+Whispers Reverberating
+
+Violence Not as a Means
+
+Spoken Without Meaning
+
+Right Moment Never Comes
+
+Memory Rots the Truth
+
+Following Ruin's Wake
+
+Hope Crushed by Reason
+
+Time Flowing Sideways
+
+Limits of the Umwelt
+
+Synthesis
+
+Observed Only in Death
+
+Quickly Going Nowhere
+
+Details Blurred by Dreams
+
+One is a Harmony
+
+Words Carved by Swords
+
+Tome of Unwritten Rules
+
+Peel the Empty Shell
+
+Souls Trained like Muscles
+
+The Self Made from Parts
+
+Relentless March of Time
+
+Choices Splitting Timelines
+
+Antithesis
+
+Ecosystem Acts as One
+
+Vibrance Leached onto Sand
+
+Nature Wrought by Nuture
+
+Archive of Everywhere
+
+Elevated District
+
+Sheltering Catacombs
+
+Monstrous Habitat
+
+Rugged Haven
+
+Cultivated Meadow
+
+Depleted Expanse
+
+Wayward Vantage
+
+Remoreseless Dunes
+
+Boundless Jungle
+
+Layered Framework
+
+Book Worm
+
+Brain Teaser
+
+Painter of Distant Worlds
+
+Potentiate Key
+
+Unnatural Habitat
+
+Ash Barrens
+
+Azoren Redactor
+
+Instrusive Insight
+
+Touch of Vagabond
+
+Neglected Creeper
+rules_text: This spell can't be countered
+Trample
+Ward {3} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)[/i]
+This creature enters with twice X +1/+1 counters on it. => This spell can't be countered.
+Trample
+Ward {3} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)[/i]
+This creature enters with twice X +1/+1 counters on it.
+
+Where to Go from Here
+
+Dread Wastes Catoblepas
+
+Capricious Orator
+
+Bitterness
+
+Relic Cataloguer
+
+Deepway Stalker
+
+Throughline Navigator
+
+Gilded Necrotect
+
+Wretch of the Deep Earth
+
+Bridled Essence
+
+Enforcer of Unity
+
+Leyline Roamer
+
+Dread Wastes Marauder
+
+Imposing Precedent
+
+Wise Edifice
+
+Shape the Biosphere
+
+Parvin Battle-Scholar
+
+Reflections of Tides
+
+Khasan's Truesight
+
+Voidgullet
+
+Retroactive Continuity
+
+Caustic Bubble
+
+Vivarium Ravager
+
+Tempest Queller
+
+Learning to Learn
+
+Deep Earth Wight
+
+Cinderspittle
+
+Shifting Goalposts
+
+Fleshcrafting
+
+Cursed Athame
+
+Null Hypothesis
+
+Interpreter of Ruins
+
+Malevolent Anomaly
+
+Shard of the Suncore
+
+Essence Parasite
+
+Taste of Longevity
+
+Scitoran Initiation
+
+Mumuring Vestige
+
+Disgraced Scitoran
+
+Aspiring Dignitary
+
+Transcendent Parvin
+
+Disgraced Maftet
+
+Aloof Occlusion
+
+Papercut
+rules_text: This spell deals 3 damage to target attacking or blocking creature. Scry 1. => Papercut deals 3 damage to target attacking or blocking creature. Scry 1.
+
+Scitoran Digressor
+
+Beating a Dead Horse
+
+Bloodshot Beholder
+
+Jaded Scavenger
+
+Pursuit of Perfection
+
+Sightmite
+
+Gaze of Derukoskai
+
+Warmage of the Wastes
+
+Motives of the Fae
+
+Pitiless Gaze
+
+Arcane Anomaly
+
+Mythological Might
+
+Renegade Orator
+rules_text: When this creature enters, each player creates a tapped Thesis token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i]
+Whenever a player sacrifices an artifact, each of that player's opponents creates a 1/1colorless Scout artifact creature token. => When this creature enters, each player creates a tapped Thesis token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i]
+Whenever a player sacrifices an artifact, each of that player's opponents creates a 1/1 colorless Scout artifact creature token.
+
+Encroaching Sands
+
+Irrepressible Instinct
+
+Fostering Sphinx
+
+Watcher of Nowhere
+
+Query Spewer
+
+Responses to Trauma
+
+Try and Try Again
+
+Gatekeeping
+
+The Hero's Journey
+
+Keeper of the Archive
+
+Sensory Scramble
+
+Riddle Gnawer
+
+Sower of Kernels
+
+Azoren Portalmancer
+
+Epiphany
+
+Perspective Seeker
+
+Determiner of Histories
+
+Nowhere Hydrosophist
+
+Memory Half-Formed
+
+Emergent Pyromancy
+
+Appeal to Probability
+
+Appeal to Wealth
+
+Cast into Nowhere
+
+Inquisitive Behemoth
+
+Expose to Eternity
+
+Superego Imperator
+
+Appeal to Emotion
+
+Lives Traded for Comfort
+
+Autarcha Mythbreaker
+
+Rising-Tide, the Mediator
+
+Reforge the Mind
+
+Spores of Oxidaat
+
+Appeal to Tradition
+
+Fragments of the Self
+
+Discerning Eye
+
+Vagabond, the Agonist
+
+Sanctioned Warmage
+
+Apophenia
+
+Loremaster of Eternity
+
+Voice of the Endangered
+
+Lyon's Meddling
+
+Nervestriker
+
+Gelatinous Strider
+
+Exacting Beholder
+
+Vandire, Dragon's Augur
+
+Demon-Blade Iconoclast
+
+Forlorn Hope
+
+Multiplanar Surveillance
+
+Appeal to Purity
+
+Archive Intruder
+rules_text: Ward—Discard a card.
+If you would draw a card and you haven't sacrificed a Thesis token this turn, instead create a Thesis token.. [i](This includes by Thesis tokens. A Thesis token is an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)[/i] => Ward—Discard a card.
+If you would draw a card and you haven't sacrificed a Thesis token this turn, instead create a Thesis token. [i](This includes by Thesis tokens. A Thesis token is an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)[/i]
+
+Excision Agent
+
+Claws of the Maftet
+
+Theater of the Mind
+
+Locus of Flux
+
+Faithless Miracle
+
+Afflicted Prodigy
+
+Khasan the Reclaimer
+
+Geomantic Overhaul
+
+Mutiplying Misfortunes
+
+Speakers of Utopia
+
+Doom of Dunes
+
+Demagogue of Bolas
+
+Horizon of the Umwelt
+
+Knowledge
+
+Curse of Stolen Knowledge
+
+Deep and Dread Truth
+
+Auric Infusion
+
+Hypothesis
+
+Bound Together
+
+The Suncore
+
+Whimshifter
+
+Dread Wastes Observer
+
+Dissent Sleeper
+
+Trinket Specialist
+
+Withdraw into Thought
+
+Preserved Hellkite
+
+Census Keeper
+
+Cherished Dancer
+
+Vivarium Tracker
+
+Artiste Mage
+
+Quiverquill Scribe
+
+Erratic Understudy
+
+Worldview Shifter
+
+Tender of the Spiral
+
+Playful Apprentice
+
+Favored Scholar
+
+Devoted Excruciator
+
+Senior Archivist
+
+Steward of the Vivarium
+
+Indentured Artisan
+
+Promising Understudy
+
+Defiant Antiquarian
+
+Expedition Armorer
+
+Spire Thaumaturge
+
+The Rule of Three
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I — Create a 1/1 white Advisor creature token.
+II — You gain 2 life.
+III — Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.
+IV — Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped.
+
+Actions Reflect Thought
+
+Worldshaper Apprentice
+
+Whisperer of the Forbidden
+
+Uplifted Legate
+
+Soulbound Transcriber
+
+Trinket Infuser
+
+Tempted Archivist
+
+Earth's Reclaimer
+
+Quarantine Warden
+
+Archive Understudy
+
+Geoskitter Drone
+
+Parvin Familiar
+
+Mineshaft Foreman
+
+Beckoner of Spirits
+
+Synesthetic Curator
+
+Suppressor of the Deep
+
+Arbiter of Passion
+
+Arbiter of Instinct
+
+Needle Basin Drifter
+
+Oxidaat, Deep Decay
+
+Arbiter of Law
+
+Arbiter of Perfection
+
+Arbiter of Agency
+
+Resplendence of Flowers
+
+Corruption Screecher
+
+Vivarium Pinestalker
+
+Sphinx of Black Quartz
+
+Muster of Malevolence
+
+Timeless Orator
+
+Maximus Thane, Ur-Maftet
+
+Storm Conductor
+
+Interpreter of Synthesis
+
+Azor Oasis
+
+Seer of the Blind Eternities
+
+Sovereign of Nowhere
+
+Ameret, Faith and Fury
+rules_text:  => This spell costs {1} less to cast for each card type among cards in your graveyard.
+[+1]: Discard a card, then draw a card. If you discarded a nonland card this way, you may have Ameret become a 3/3 Angel creature with flying, lifelink, indestructible, and haste until end of turn.
+[-2]: Ameret deals 3 damage to any target. You gain 3 life.
+[-9]: Create thirty three 1/1 white Cleric creature tokens.
+
+Force of Savagery
+
+Thesis
+
+Primordial Might
+
+Ancient Majesty
+
+Wild Growth
+
+Geoskitter Hive
+
+Promised Youth
+
+Keen Sense
+
+Construct
+
+Treasure
+
+Elemental
+
+Elemental
+
+Eye Horror
+
+Eye Horror
+
+Scout
+
+Advisor
+
+Shapeshifter
+
+Collapsing Charges
+
+Bonesplitter
+
+Prismatic Lens
+
+Manalith
+
+Lotus Bud
+
+Knight
+
+Jellyfish
+
+Pet of Vagabond
+rules_text:  => [0]: Each opponent discards a card. If a land card was discarded this way, draw a card.
+[-3]: Target nonland permanent gains indestructible until end of turn if you control it. Otherwise, destroy it.
+[-8]: Look at the top half of your library, rounded up. You may cast two cards from among them by paying 1 life rather than their mana costs, then shuffle.
+
+Snake
+
+Lyon, Mage of the Wastes
+rules_text:  => When you cast your first prepared spell during each of your turns, you may activate one of Lyon's loyalty abilities. [i](You still pay its costs.)[/i]
+[+2]: Add {U}{R}{W}. Spend this mana only to cast prepared spells.
+[-3]: Create a 3/3 blue Elemental creature token. At the beginning of the next upkeep, draw a card.
+
+Trespasser's Curse
+
+Cleric
+
+Verdant Expanse
+
+Handy Handicraft
+
+Banishing Light
+
+Lingering Necrosis
+
+
+VERSION 6 CHANGELOG
 ====================
 
 Expedition Chaperone added.

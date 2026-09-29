@@ -1,4 +1,329 @@
-﻿VERSION 17 CHANGELOG
+﻿VERSION 18 CHANGELOG
+====================
+
+Derelict Farmhand added.
+Gateway Researcher added.
+
+Lurking Farmhand removed.
+Magifauna Researcher removed.
+
+Arch-Cavalier
+
+Sailor of the Severed Strait
+
+Underbelly Uprising
+
+Blow It Up
+
+Renegade Mechanic
+
+Regulate
+
+Fleshripper Griffin
+
+Muck About
+
+Metalcruncher
+
+Quicksilver Steed
+
+Nugget of Durendite
+
+Durendite-Plated Anvil
+
+Servocrafting
+
+Banner Wings
+
+Devastation Generator
+
+Traveling Apothecary
+
+Exo-Suit Foreman
+
+Rogue Bombardier
+
+Forbidden Research
+
+House de Luc Loyalist
+rules_text: When this creature enters, search your library for an Equipment card, reveal it, put it into your hand, then shuffle.
+Equipment you control have magnetize. [i](When it enters, either attach it to a creature you control or create a 1/1 Servo artifact creature token. Each instance triggers separately.)[/i] => When this creature enters, search your library for an Equipment, Edmon, or Knight card, reveal it, put it into your hand, then shuffle.
+Other Knights you control get +1/+1.
+pt: 2/3 => 3/3
+
+Break-Laws, Servo Liberator
+
+Weapons Stockpile
+
+Bishop of Transhumanism
+
+Prostheticycle
+
+Iterated Evolution
+
+The Mage-Beast of Erablis
+
+Debased Cavalier
+
+Bile Troll
+
+Hulldog
+
+Drifting Hulk
+
+Lumen Mite
+
+Gatebreaker Hammer
+
+Erablis Explorator
+
+Steel-Shell Tarasque
+
+Stasis Grenade
+
+Flood of Inspiration
+
+Overclocked Courier
+
+Prime Minister Marchant
+
+Critical Mishap
+
+Abyssal Hydra
+
+Crapshoot
+
+Mechanicus Maximus
+
+Gilded Champion
+
+Patriarch of House de Luc
+
+Tear the Veil
+
+Prestigious Horse
+
+Greywater Foundry
+
+Influx of Chaos
+
+Tickelion
+
+Eerie Watcher
+
+Protothopter
+
+Rifled Crossbow
+
+Interrogator's Claws
+
+Icefall Gargoyle
+
+Edmon de Luc
+rules_text:  => {3}: You may activate a loyalty ability of Edmon you haven't activated this turn. Activate only as a sorcery.
+[+1]: Target player loses 2 life.
+[-1]: Target player discards a card.
+[-3]: Target player sacrifices a creature.
+
+Toy Soldiers
+
+Inventor's Workstation
+
+Enille, the First Dragonborn
+
+Gevau, the First Gnoll
+
+Chut, the First Nezumi
+
+Tham, the First Merfolk
+
+Recul, the First Aven
+
+Luddism
+
+Artisan's Boots
+
+Bad Batch
+
+Here Comes the Train
+
+Parliament Guards
+
+Kick in the Head
+
+Preacher of the Machine
+
+Engine Hauler
+
+Engine of War
+
+Prototype Handcannon
+
+Boulder Lugger
+
+Democratic Processor
+
+Unionized Worker
+
+Mobile Jail
+
+Power Sword
+
+Lyon, Bringer of Artifice
+rules_text:  => At the beginning of your first main phase, you may scry 2.
+[+1]: Draw two cards, then put two cards from your hand on top of your library in any order.
+[-2]: Mill a card. When you do, Lyon deals damage to target creature or planeswalker equal to that card's mana value.
+[-5]: Mill three cards. You may cast a card milled this way without paying its mana cost.
+
+Servo Construct
+
+Servo
+
+Treasure
+
+Blade-Leg Automaton
+
+Towering Warlord
+
+Mirrormuck
+
+Deep-Sea Salvager
+
+Into the Furnace
+
+Durendite Railblazer
+
+Armor-Piercing Shot
+
+Whimsical Scholar
+
+Brutal Rebuke
+
+Cybernetic Zealot
+
+In Need of Repair
+
+Construct
+
+Knight of Grand Rosige
+
+Rosige Skywatcher
+
+Monster Anatomist
+
+Wrath of the Monstrous
+
+Veteran of Erablis
+
+Clue
+
+Smuggler's Warehouse
+
+Awe-Inspiring Blade
+
+Cluttered Desk
+
+Crude Ironworks
+
+Unregulated Testbed
+
+Gargantuan Glowsnail
+
+Rock 'Em, Sock 'Em
+
+More Workers than Work
+
+Squeaky Mouser
+
+Servocrafter's Station
+
+Giant Larva
+
+Griffin Hatchling
+
+Ousted Scion
+
+Duress
+
+Iridescent Concoction
+
+Pungent Concoction
+
+Volatile Concoction
+rules_text: When this artifact enters, exile the top card of your library. Until the end of of your next turn, you may play that card.
+{1}{R}, Sacrifice this artifact: Draw a card. => When this artifact enters, exile the top card of your library. Until the end of your next turn, you may play that card.
+{1}{R}, Sacrifice this artifact: Draw a card.
+
+Luminous Concoction
+
+Glutinous Concoction
+
+Elven Shipwreck
+
+Gevau's Warbeast
+
+Armored Personnel
+
+Tarasque Prowler
+
+Ornate Wanderers
+
+Necroartifice Behemoth
+
+Mistig Landwatcher
+
+Sphinx's Revelation
+
+Democracy's Warden
+
+Hydraulic Hauler
+
+Jet Engineer
+
+Foundry Crusher
+
+Witness of Cycles
+
+Black Lotus
+
+Knightwatch Sapper
+
+Blindside
+
+Horseplay
+
+Rooster Wrangling
+
+Underworld Forge
+
+Worker
+
+Spirit
+
+Bird
+
+Deserted Trail
+
+Game Trail
+
+Choked Estuary
+
+Port Town
+
+Foreboding Ruins
+
+Legacy Foundations
+
+Imperial Barracks
+
+Horizon of Origins
+
+Flourishing Waterways
+
+Fortified Village
+
+
+VERSION 17 CHANGELOG
 ====================
 
 Kick in the Head added.

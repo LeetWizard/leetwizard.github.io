@@ -5,7 +5,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "283"
     },
     {
         "card_name": "Arbiter of Perfection",
@@ -13,7 +13,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "284"
     },
     {
         "card_name": "Arbiter of Agency",
@@ -21,7 +21,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "285"
     },
     {
         "card_name": "Arbiter of Passion",
@@ -29,7 +29,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "279"
     },
     {
         "card_name": "Arbiter of Instinct",
@@ -37,7 +37,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "280"
     },
     {
         "card_name": "Demagogue of Bolas",
@@ -45,7 +45,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "223"
     },
     {
         "card_name": "Horizon of the Umwelt",
@@ -53,7 +53,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "224"
     },
     {
         "card_name": "Curse of Stolen Knowledge",
@@ -61,7 +61,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "226"
     },
     {
         "card_name": "Auric Infusion",
@@ -69,7 +69,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "228"
     },
     {
         "card_name": "Bound Together",
@@ -77,7 +77,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "230"
     },
     {
         "card_name": "Faithless Miracle",
@@ -85,7 +85,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "216"
     },
     {
         "card_name": "Knowledge",
@@ -93,7 +93,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "225"
     },
     {
         "card_name": "Deep and Dread Truth",
@@ -101,7 +101,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "227"
     },
     {
         "card_name": "Geomantic Overhaul",
@@ -109,7 +109,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "219"
     },
     {
         "card_name": "Speakers of Utopia",
@@ -117,15 +117,15 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "221"
     },
     {
         "card_name": "Appeal to Purity",
         "number": 3,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "210"
     },
     {
         "card_name": "Lyon, Mage of the Wastes",
@@ -133,7 +133,7 @@
         "shape": "planeswalker",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "325"
     },
     {
         "card_name": "Afflicted Prodigy",
@@ -141,23 +141,23 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "217"
     },
     {
         "card_name": "Appeal to Emotion",
         "number": 114,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "188"
     },
     {
         "card_name": "Appeal to Tradition",
         "number": 153,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "194"
     },
     {
         "card_name": "Azoren Portalmancer",
@@ -165,23 +165,23 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "175"
     },
     {
         "card_name": "Appeal to Probability",
         "number": 41,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "182"
     },
     {
         "card_name": "Appeal to Wealth",
         "number": 78,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "183"
     },
     {
         "card_name": "Autarcha Mythbreaker",
@@ -189,7 +189,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "190"
     },
     {
         "card_name": "Doom of Dunes",
@@ -197,7 +197,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "222"
     },
     {
         "card_name": "Determiner of Histories",
@@ -205,7 +205,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "178"
     },
     {
         "card_name": "Epiphany",
@@ -213,7 +213,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "176"
     },
     {
         "card_name": "Archive Intruder",
@@ -221,7 +221,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "211"
     },
     {
         "card_name": "Cast into Nowhere",
@@ -229,7 +229,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "184"
     },
     {
         "card_name": "Inquisitive Behemoth",
@@ -237,7 +237,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "185"
     },
     {
         "card_name": "Expose to Eternity",
@@ -245,7 +245,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "186"
     },
     {
         "card_name": "Maximus Thane, Ur-Maftet",
@@ -253,7 +253,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "292"
     },
     {
         "card_name": "Memory Half-Formed",
@@ -261,7 +261,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "180"
     },
     {
         "card_name": "Corruption Screecher",
@@ -269,7 +269,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "287"
     },
     {
         "card_name": "Interpreter of Synthesis",
@@ -277,7 +277,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "294"
     },
     {
         "card_name": "Needle Basin Drifter",
@@ -285,7 +285,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "281"
     },
     {
         "card_name": "Nowhere Hydrosophist",
@@ -293,7 +293,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "179"
     },
     {
         "card_name": "Oxidaat, Deep Decay",
@@ -301,7 +301,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "282"
     },
     {
         "card_name": "Emergent Pyromancy",
@@ -309,7 +309,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "181"
     },
     {
         "card_name": "Lives Traded for Comfort",
@@ -317,7 +317,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "189"
     },
     {
         "card_name": "Rising-Tide, the Mediator",
@@ -325,7 +325,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "191"
     },
     {
         "card_name": "Reforge the Mind",
@@ -333,7 +333,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "192"
     },
     {
         "card_name": "Spores of Oxidaat",
@@ -341,7 +341,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "193"
     },
     {
         "card_name": "Mutiplying Misfortunes",
@@ -349,7 +349,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "220"
     },
     {
         "card_name": "Perspective Seeker",
@@ -357,7 +357,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "177"
     },
     {
         "card_name": "Seer of the Blind Eternities",
@@ -365,7 +365,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "296"
     },
     {
         "card_name": "Sovereign of Nowhere",
@@ -373,7 +373,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "297"
     },
     {
         "card_name": "Suppressor of the Deep",
@@ -381,7 +381,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "278"
     },
     {
         "card_name": "Storm Conductor",
@@ -389,7 +389,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "293"
     },
     {
         "card_name": "Resplendence of Flowers",
@@ -397,7 +397,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "286"
     },
     {
         "card_name": "Aspiring Dignitary",
@@ -405,7 +405,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "144"
     },
     {
         "card_name": "Superego Imperator",
@@ -413,23 +413,23 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "187"
     },
     {
         "card_name": "Beating a Dead Horse",
         "number": 81,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "150"
     },
     {
         "card_name": "Arcane Anomaly",
         "number": 116,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "159"
     },
     {
         "card_name": "Aloof Occlusion",
@@ -437,15 +437,15 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "147"
     },
     {
         "card_name": "The Hero's Journey",
         "number": 18,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "170"
     },
     {
         "card_name": "Beckoner of Spirits",
@@ -453,7 +453,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "276"
     },
     {
         "card_name": "Deep Earth Wight",
@@ -461,7 +461,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "130"
     },
     {
         "card_name": "Bloodshot Beholder",
@@ -469,7 +469,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "151"
     },
     {
         "card_name": "Archive Understudy",
@@ -477,7 +477,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "272"
     },
     {
         "card_name": "Mineshaft Foreman",
@@ -485,7 +485,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "275"
     },
     {
         "card_name": "Interpreter of Ruins",
@@ -493,7 +493,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "136"
     },
     {
         "card_name": "Disgraced Maftet",
@@ -501,7 +501,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "146"
     },
     {
         "card_name": "Caustic Bubble",
@@ -509,7 +509,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "126"
     },
     {
         "card_name": "Earth's Reclaimer",
@@ -517,7 +517,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "270"
     },
     {
         "card_name": "Null Hypothesis",
@@ -525,7 +525,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "135"
     },
     {
         "card_name": "Keeper of the Archive",
@@ -533,7 +533,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "171"
     },
     {
         "card_name": "Encroaching Sands",
@@ -541,7 +541,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "162"
     },
     {
         "card_name": "Cinderspittle",
@@ -549,7 +549,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "131"
     },
     {
         "card_name": "Essence Parasite",
@@ -557,7 +557,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "139"
     },
     {
         "card_name": "Papercut",
@@ -565,15 +565,15 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "148"
     },
     {
         "card_name": "Learning to Learn",
         "number": 56,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "129"
     },
     {
         "card_name": "Fleshcrafting",
@@ -581,7 +581,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "133"
     },
     {
         "card_name": "Cursed Athame",
@@ -589,7 +589,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "134"
     },
     {
         "card_name": "Fostering Sphinx",
@@ -597,7 +597,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "164"
     },
     {
         "card_name": "Parvin Battle-Scholar",
@@ -605,7 +605,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "121"
     },
     {
         "card_name": "Query Spewer",
@@ -613,7 +613,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "166"
     },
     {
         "card_name": "Gaze of Derukoskai",
@@ -621,7 +621,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "155"
     },
     {
         "card_name": "Disgraced Scitoran",
@@ -629,23 +629,23 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "143"
     },
     {
         "card_name": "Gatekeeping",
         "number": 163,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "169"
     },
     {
         "card_name": "Pursuit of Perfection",
         "number": 25,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "153"
     },
     {
         "card_name": "Reflections of Tides",
@@ -653,7 +653,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "122"
     },
     {
         "card_name": "Malevolent Anomaly",
@@ -661,7 +661,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "137"
     },
     {
         "card_name": "Irrepressible Instinct",
@@ -669,7 +669,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "163"
     },
     {
         "card_name": "Geoskitter Drone",
@@ -677,7 +677,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "273"
     },
     {
         "card_name": "Quarantine Warden",
@@ -685,7 +685,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "271"
     },
     {
         "card_name": "Retroactive Continuity",
@@ -693,7 +693,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "125"
     },
     {
         "card_name": "Mumuring Vestige",
@@ -701,7 +701,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "142"
     },
     {
         "card_name": "Parvin Familiar",
@@ -709,7 +709,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "274"
     },
     {
         "card_name": "Jaded Scavenger",
@@ -717,7 +717,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "152"
     },
     {
         "card_name": "Renegade Orator",
@@ -725,7 +725,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "161"
     },
     {
         "card_name": "Scitoran Digressor",
@@ -733,7 +733,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "149"
     },
     {
         "card_name": "Pitiless Gaze",
@@ -741,7 +741,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "158"
     },
     {
         "card_name": "Riddle Gnawer",
@@ -749,7 +749,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "173"
     },
     {
         "card_name": "Khasan's Truesight",
@@ -757,7 +757,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "123"
     },
     {
         "card_name": "Taste of Longevity",
@@ -765,7 +765,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "140"
     },
     {
         "card_name": "Scitoran Initiation",
@@ -773,15 +773,15 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "141"
     },
     {
         "card_name": "Responses to Trauma",
         "number": 104,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "167"
     },
     {
         "card_name": "Shard of the Suncore",
@@ -789,15 +789,15 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "138"
     },
     {
         "card_name": "Motives of the Fae",
         "number": 172,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "157"
     },
     {
         "card_name": "Tempest Queller",
@@ -805,15 +805,15 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "128"
     },
     {
         "card_name": "Shifting Goalposts",
         "number": 69,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "132"
     },
     {
         "card_name": "Sensory Scramble",
@@ -821,7 +821,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "172"
     },
     {
         "card_name": "Trinket Infuser",
@@ -829,7 +829,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "268"
     },
     {
         "card_name": "Mythological Might",
@@ -837,7 +837,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "160"
     },
     {
         "card_name": "Voidgullet",
@@ -845,7 +845,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "124"
     },
     {
         "card_name": "Sightmite",
@@ -853,7 +853,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "154"
     },
     {
         "card_name": "Soulbound Transcriber",
@@ -861,15 +861,15 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "267"
     },
     {
         "card_name": "Try and Try Again",
         "number": 147,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "168"
     },
     {
         "card_name": "Sower of Kernels",
@@ -877,7 +877,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "174"
     },
     {
         "card_name": "Watcher of Nowhere",
@@ -885,7 +885,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "165"
     },
     {
         "card_name": "Synesthetic Curator",
@@ -893,7 +893,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "277"
     },
     {
         "card_name": "Tempted Archivist",
@@ -901,7 +901,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "269"
     },
     {
         "card_name": "Warmage of the Wastes",
@@ -909,7 +909,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "156"
     },
     {
         "card_name": "Vivarium Ravager",
@@ -917,7 +917,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "127"
     },
     {
         "card_name": "All for Naught",
@@ -925,7 +925,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "42"
     },
     {
         "card_name": "Transcendent Parvin",
@@ -933,7 +933,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "145"
     },
     {
         "card_name": "Dissent Sleeper",
@@ -941,7 +941,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "239"
     },
     {
         "card_name": "Artisan of Whims",
@@ -949,7 +949,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "26"
     },
     {
         "card_name": "Aggressive Terraforming",
@@ -957,7 +957,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "9"
     },
     {
         "card_name": "Azoren Liason",
@@ -965,7 +965,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "6"
     },
     {
         "card_name": "Absorbing Information",
@@ -973,7 +973,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "14"
     },
     {
         "card_name": "Distorted Witness",
@@ -981,7 +981,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "20"
     },
     {
         "card_name": "Artiste Mage",
@@ -989,7 +989,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "246"
     },
     {
         "card_name": "Caravan Sage",
@@ -997,7 +997,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "17"
     },
     {
         "card_name": "Census Keeper",
@@ -1005,7 +1005,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "243"
     },
     {
         "card_name": "Adrift Moonfish",
@@ -1013,7 +1013,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "29"
     },
     {
         "card_name": "Invoke the Forbidden",
@@ -1021,7 +1021,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "39"
     },
     {
         "card_name": "Bolt from the Blue",
@@ -1029,7 +1029,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "21"
     },
     {
         "card_name": "Devious Tremorlisk",
@@ -1037,7 +1037,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "5"
     },
     {
         "card_name": "Cherished Dancer",
@@ -1045,7 +1045,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "244"
     },
     {
         "card_name": "Consult",
@@ -1053,7 +1053,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "10"
     },
     {
         "card_name": "Leave to the Sands",
@@ -1061,7 +1061,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "54"
     },
     {
         "card_name": "Cascading Thoughts",
@@ -1069,7 +1069,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "12"
     },
     {
         "card_name": "Instinctual Strike",
@@ -1077,7 +1077,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "27"
     },
     {
         "card_name": "Desert's Claim",
@@ -1085,7 +1085,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "52"
     },
     {
         "card_name": "Deft Deflection",
@@ -1093,7 +1093,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "47"
     },
     {
         "card_name": "Obliged Beyond Death",
@@ -1101,7 +1101,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "30"
     },
     {
         "card_name": "Desert Packmaster",
@@ -1109,7 +1109,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "55"
     },
     {
         "card_name": "March to Paradise",
@@ -1117,7 +1117,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "45"
     },
     {
         "card_name": "Emblem of Everywhere",
@@ -1125,7 +1125,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "33"
     },
     {
         "card_name": "Dread Wastes Observer",
@@ -1133,7 +1133,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "238"
     },
     {
         "card_name": "Oxidaat's Disciple",
@@ -1141,7 +1141,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "3"
     },
     {
         "card_name": "Erratic Understudy",
@@ -1149,7 +1149,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "248"
     },
     {
         "card_name": "Offcut of Derukoskai",
@@ -1157,7 +1157,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "56"
     },
     {
         "card_name": "Expedition Chaperone",
@@ -1165,7 +1165,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "0"
     },
     {
         "card_name": "Flow Sculptor",
@@ -1173,7 +1173,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "38"
     },
     {
         "card_name": "Pain Rewiring",
@@ -1181,7 +1181,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "44"
     },
     {
         "card_name": "Fervent Outcast",
@@ -1189,7 +1189,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "36"
     },
     {
         "card_name": "Reclaimer's Revenge",
@@ -1197,7 +1197,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "13"
     },
     {
         "card_name": "Hand of the Azoren",
@@ -1205,7 +1205,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "18"
     },
     {
         "card_name": "Forced Perspective",
@@ -1213,7 +1213,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "49"
     },
     {
         "card_name": "Petty Necromancy",
@@ -1221,7 +1221,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "50"
     },
     {
         "card_name": "Impulsive Twitcher",
@@ -1229,7 +1229,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "31"
     },
     {
         "card_name": "Resolute Spellbreaker",
@@ -1237,7 +1237,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "32"
     },
     {
         "card_name": "Pledged Apothecary",
@@ -1245,7 +1245,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "28"
     },
     {
         "card_name": "Indulgent Beholder",
@@ -1253,7 +1253,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "43"
     },
     {
         "card_name": "Preserved Hellkite",
@@ -1261,7 +1261,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "242"
     },
     {
         "card_name": "Manifested Bugbear",
@@ -1269,7 +1269,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "51"
     },
     {
         "card_name": "Sensate Ceremony",
@@ -1277,7 +1277,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "22"
     },
     {
         "card_name": "Query Guardian",
@@ -1285,7 +1285,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "37"
     },
     {
         "card_name": "Isolated Scholar",
@@ -1293,7 +1293,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "24"
     },
     {
         "card_name": "Quiverquill Scribe",
@@ -1301,7 +1301,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "247"
     },
     {
         "card_name": "Rapid Burnout",
@@ -1309,7 +1309,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "4"
     },
     {
         "card_name": "Tender of the Spiral",
@@ -1317,7 +1317,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "250"
     },
     {
         "card_name": "Rehabilitation Vault",
@@ -1325,7 +1325,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "48"
     },
     {
         "card_name": "Obsess Over Secrets",
@@ -1333,7 +1333,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "7"
     },
     {
         "card_name": "Skeletal Repurposing",
@@ -1341,7 +1341,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "35"
     },
     {
         "card_name": "Sanguine Temper",
@@ -1349,7 +1349,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "8"
     },
     {
         "card_name": "Utopist Guide",
@@ -1357,7 +1357,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "2"
     },
     {
         "card_name": "Spirit's Duty",
@@ -1365,7 +1365,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "46"
     },
     {
         "card_name": "Orderly Provost",
@@ -1373,7 +1373,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "34"
     },
     {
         "card_name": "Stoneshroud Wurm",
@@ -1381,7 +1381,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "15"
     },
     {
         "card_name": "Scitoran Overseer",
@@ -1389,7 +1389,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "40"
     },
     {
         "card_name": "Vivarium Tracker",
@@ -1397,7 +1397,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "245"
     },
     {
         "card_name": "Tactician Exemplar",
@@ -1405,7 +1405,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "23"
     },
     {
         "card_name": "Reflect Inwards",
@@ -1413,7 +1413,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "53"
     },
     {
         "card_name": "Umwelder Artisan",
@@ -1421,7 +1421,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "25"
     },
     {
         "card_name": "Tyrant of Nowhere",
@@ -1429,7 +1429,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "16"
     },
     {
         "card_name": "Wonders of the World",
@@ -1437,7 +1437,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "41"
     },
     {
         "card_name": "Trinket Specialist",
@@ -1445,7 +1445,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "240"
     },
     {
         "card_name": "Superego Agent",
@@ -1453,7 +1453,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "19"
     },
     {
         "card_name": "Whispering Ancient",
@@ -1461,7 +1461,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "11"
     },
     {
         "card_name": "Wrathful Rebuttal",
@@ -1469,7 +1469,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "1"
     },
     {
         "card_name": "Worldview Shifter",
@@ -1477,7 +1477,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "249"
     },
     {
         "card_name": "Hope Crushed by Reason",
@@ -1485,7 +1485,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "65"
     },
     {
         "card_name": "Withdraw into Thought",
@@ -1493,7 +1493,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "241"
     },
     {
         "card_name": "Observed Only in Death",
@@ -1501,7 +1501,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "69"
     },
     {
         "card_name": "Quickly Going Nowhere",
@@ -1509,7 +1509,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "70"
     },
     {
         "card_name": "The Rule of Three",
@@ -1517,7 +1517,7 @@
         "shape": "saga",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "261"
     },
     {
         "card_name": "e"
@@ -1528,7 +1528,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "66"
     },
     {
         "card_name": "e"
@@ -1558,7 +1558,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "195"
     },
     {
         "card_name": "Discerning Eye",
@@ -1566,7 +1566,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "196"
     },
     {
         "card_name": "Nervestriker",
@@ -1574,7 +1574,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "203"
     },
     {
         "card_name": "Sanctioned Warmage",
@@ -1582,7 +1582,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "198"
     },
     {
         "card_name": "Gelatinous Strider",
@@ -1590,7 +1590,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "204"
     },
     {
         "card_name": "Lyon's Meddling",
@@ -1598,7 +1598,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "202"
     },
     {
         "card_name": "Timeless Orator",
@@ -1606,7 +1606,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "291"
     },
     {
         "card_name": "Vagabond, the Agonist",
@@ -1614,7 +1614,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "197"
     },
     {
         "card_name": "Whimshifter",
@@ -1622,7 +1622,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "237"
     },
     {
         "card_name": "Vivarium Pinestalker",
@@ -1630,7 +1630,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "288"
     },
     {
         "card_name": "Throughline Navigator",
@@ -1638,7 +1638,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "111"
     },
     {
         "card_name": "Gilded Necrotect",
@@ -1646,7 +1646,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "112"
     },
     {
         "card_name": "Wretch of the Deep Earth",
@@ -1654,7 +1654,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "113"
     },
     {
         "card_name": "Worldshaper Apprentice",
@@ -1662,7 +1662,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "264"
     },
     {
         "card_name": "Bridled Essence",
@@ -1670,7 +1670,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "114"
     },
     {
         "card_name": "Azoren Redactor",
@@ -1678,7 +1678,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "101"
     },
     {
         "card_name": "Instrusive Insight",
@@ -1686,7 +1686,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "102"
     },
     {
         "card_name": "Touch of Vagabond",
@@ -1694,7 +1694,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "103"
     },
     {
         "card_name": "Neglected Creeper",
@@ -1702,15 +1702,15 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "104"
     },
     {
         "card_name": "Where to Go from Here",
         "number": 230,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "105"
     },
     {
         "card_name": "Playful Apprentice",
@@ -1718,7 +1718,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "251"
     },
     {
         "card_name": "Favored Scholar",
@@ -1726,7 +1726,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "252"
     },
     {
         "card_name": "Devoted Excruciator",
@@ -1734,7 +1734,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "253"
     },
     {
         "card_name": "Senior Archivist",
@@ -1742,7 +1742,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "254"
     },
     {
         "card_name": "Steward of the Vivarium",
@@ -1750,15 +1750,15 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "255"
     },
     {
         "card_name": "Actions Reflect Thought",
         "number": 277,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "262"
     },
     {
         "card_name": "Memory Rots the Truth",
@@ -1766,7 +1766,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "63"
     },
     {
         "card_name": "Following Ruin's Wake",
@@ -1774,7 +1774,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "64"
     },
     {
         "card_name": "Violence Not as a Means",
@@ -1782,7 +1782,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "60"
     },
     {
         "card_name": "Peel the Empty Shell",
@@ -1790,47 +1790,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "Wistful Sphinx",
-        "number": 277,
-        "shape": "normal",
-        "set": "SPX",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "One is a Harmony",
-        "number": 280,
-        "shape": "normal",
-        "set": "SPX",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "Words Carved by Swords",
-        "number": 282,
-        "shape": "battle split",
-        "set": "SPX",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "Whispers Reverberating",
-        "number": 284,
-        "shape": "normal",
-        "set": "SPX",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "Spoken Without Meaning",
-        "number": 286,
-        "shape": "normal",
-        "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "position": "75"
     },
     {
         "card_name": "Masks on Blank Canvas",
@@ -1838,19 +1798,39 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "58"
     },
     {
-        "card_name": "e"
+        "card_name": "One is a Harmony",
+        "number": 280,
+        "shape": "normal",
+        "set": "SPX",
+        "rotated": false,
+        "position": "72"
     },
     {
-        "card_name": "e"
+        "card_name": "Words Carved by Swords",
+        "number": 282,
+        "shape": "battle split",
+        "set": "SPX",
+        "rotated": true,
+        "position": "73"
     },
     {
-        "card_name": "e"
+        "card_name": "Whispers Reverberating",
+        "number": 284,
+        "shape": "normal",
+        "set": "SPX",
+        "rotated": false,
+        "position": "59"
     },
     {
-        "card_name": "e"
+        "card_name": "Spoken Without Meaning",
+        "number": 286,
+        "shape": "normal",
+        "set": "SPX",
+        "rotated": false,
+        "position": "61"
     },
     {
         "card_name": "er"
@@ -1873,7 +1853,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "205"
     },
     {
         "card_name": "Apophenia",
@@ -1881,7 +1861,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "199"
     },
     {
         "card_name": "Khasan the Reclaimer",
@@ -1889,7 +1869,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "218"
     },
     {
         "card_name": "Ameret, Faith and Fury",
@@ -1897,15 +1877,15 @@
         "shape": "planeswalker",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "298"
     },
     {
         "card_name": "Multiplanar Surveillance",
         "number": 217,
         "shape": "battle split",
         "set": "SPX",
-        "rotated": false,
-        "position": ""
+        "rotated": true,
+        "position": "209"
     },
     {
         "card_name": "Sphinx of Black Quartz",
@@ -1913,7 +1893,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "289"
     },
     {
         "card_name": "Vandire, Dragon's Augur",
@@ -1921,7 +1901,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "206"
     },
     {
         "card_name": "Demon-Blade Iconoclast",
@@ -1929,7 +1909,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "207"
     },
     {
         "card_name": "Forlorn Hope",
@@ -1937,7 +1917,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "208"
     },
     {
         "card_name": "Voice of the Endangered",
@@ -1945,7 +1925,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "201"
     },
     {
         "card_name": "Enforcer of Unity",
@@ -1953,7 +1933,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "115"
     },
     {
         "card_name": "Leyline Roamer",
@@ -1961,7 +1941,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "116"
     },
     {
         "card_name": "Muster of Malevolence",
@@ -1969,7 +1949,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "290"
     },
     {
         "card_name": "Loremaster of Eternity",
@@ -1977,7 +1957,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "200"
     },
     {
         "card_name": "Uplifted Legate",
@@ -1985,7 +1965,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "266"
     },
     {
         "card_name": "Dread Wastes Catoblepas",
@@ -1993,7 +1973,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "106"
     },
     {
         "card_name": "Capricious Orator",
@@ -2001,7 +1981,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "107"
     },
     {
         "card_name": "Whisperer of the Forbidden",
@@ -2009,7 +1989,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "265"
     },
     {
         "card_name": "Dread Wastes Marauder",
@@ -2017,7 +1997,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "117"
     },
     {
         "card_name": "Deepway Stalker",
@@ -2025,7 +2005,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "110"
     },
     {
         "card_name": "Indentured Artisan",
@@ -2033,7 +2013,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "256"
     },
     {
         "card_name": "Promising Understudy",
@@ -2041,7 +2021,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "257"
     },
     {
         "card_name": "Bitterness",
@@ -2049,7 +2029,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "108"
     },
     {
         "card_name": "Relic Cataloguer",
@@ -2057,7 +2037,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "109"
     },
     {
         "card_name": "Spire Thaumaturge",
@@ -2065,7 +2045,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "260"
     },
     {
         "card_name": "Life Flashes, Death Lingers",
@@ -2073,7 +2053,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "57"
     },
     {
         "card_name": "Right Moment Never Comes",
@@ -2081,7 +2061,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "62"
     },
     {
         "card_name": "Defiant Antiquarian",
@@ -2089,7 +2069,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "258"
     },
     {
         "card_name": "Expedition Armorer",
@@ -2097,7 +2077,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "259"
     },
     {
         "card_name": "Choices Splitting Timelines",
@@ -2105,7 +2085,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "79"
     },
     {
         "card_name": "Souls Trained like Muscles",
@@ -2113,7 +2093,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "76"
     },
     {
         "card_name": "The Self Made from Parts",
@@ -2121,7 +2101,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "77"
     },
     {
         "card_name": "Limits of the Umwelt",
@@ -2129,7 +2109,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "67"
     },
     {
         "card_name": "Relentless March of Time",
@@ -2137,7 +2117,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "78"
     },
     {
         "card_name": "Details Blurred by Dreams",
@@ -2145,7 +2125,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "71"
     },
     {
         "card_name": "e"
@@ -2159,7 +2139,7 @@
         "shape": "planeswalker",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "323"
     },
     {
         "card_name": "Tome of Unwritten Rules",
@@ -2167,7 +2147,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "74"
     },
     {
         "card_name": "e"
@@ -2193,7 +2173,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "229"
     },
     {
         "card_name": "Synthesis",
@@ -2201,7 +2181,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "68"
     },
     {
         "card_name": "e"
@@ -2231,7 +2211,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "236"
     },
     {
         "card_name": "Claws of the Maftet",
@@ -2239,7 +2219,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "213"
     },
     {
         "card_name": "Excision Agent",
@@ -2247,7 +2227,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "212"
     },
     {
         "card_name": "Locus of Flux",
@@ -2255,7 +2235,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "215"
     },
     {
         "card_name": "Shape the Biosphere",
@@ -2263,7 +2243,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "120"
     },
     {
         "card_name": "Book Worm",
@@ -2271,7 +2251,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "95"
     },
     {
         "card_name": "Imposing Precedent",
@@ -2279,7 +2259,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "118"
     },
     {
         "card_name": "Wise Edifice",
@@ -2287,7 +2267,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "119"
     },
     {
         "card_name": "Brain Teaser",
@@ -2295,7 +2275,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "96"
     },
     {
         "card_name": "Painter of Distant Worlds",
@@ -2303,7 +2283,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "97"
     },
     {
         "card_name": "Potentiate Key",
@@ -2311,7 +2291,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "98"
     },
     {
         "card_name": "Antithesis",
@@ -2319,7 +2299,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "80"
     },
     {
         "card_name": "e"
@@ -2351,7 +2331,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "85"
     },
     {
         "card_name": "Sheltering Catacombs",
@@ -2359,7 +2339,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "86"
     },
     {
         "card_name": "Monstrous Habitat",
@@ -2367,7 +2347,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "87"
     },
     {
         "card_name": "Rugged Haven",
@@ -2375,7 +2355,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "88"
     },
     {
         "card_name": "Cultivated Meadow",
@@ -2383,7 +2363,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "89"
     },
     {
         "card_name": "er"
@@ -2406,7 +2386,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "90"
     },
     {
         "card_name": "Wayward Vantage",
@@ -2414,7 +2394,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "91"
     },
     {
         "card_name": "Layered Framework",
@@ -2422,7 +2402,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "94"
     },
     {
         "card_name": "Remoreseless Dunes",
@@ -2430,7 +2410,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "92"
     },
     {
         "card_name": "Boundless Jungle",
@@ -2438,7 +2418,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "93"
     },
     {
         "card_name": "er"
@@ -2461,7 +2441,7 @@
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "295"
     },
     {
         "card_name": "Theater of the Mind",
@@ -2469,7 +2449,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "214"
     },
     {
         "card_name": "Archive of Everywhere",
@@ -2477,7 +2457,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "84"
     },
     {
         "card_name": "Ash Barrens",
@@ -2485,7 +2465,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "100"
     },
     {
         "card_name": "Unnatural Habitat",
@@ -2493,7 +2473,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "99"
     },
     {
         "card_name": "Ecosystem Acts as One",
@@ -2501,7 +2481,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "81"
     },
     {
         "card_name": "Nature Wrought by Nuture",
@@ -2509,7 +2489,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "83"
     },
     {
         "card_name": "Vibrance Leached onto Sand",
@@ -2517,7 +2497,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "82"
     },
     {
         "card_name": "e"
@@ -2546,7 +2526,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "231"
     },
     {
         "card_name": "Island",
@@ -2554,7 +2534,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "232"
     },
     {
         "card_name": "Swamp",
@@ -2562,7 +2542,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "233"
     },
     {
         "card_name": "Mountain",
@@ -2570,7 +2550,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "234"
     },
     {
         "card_name": "Forest",
@@ -2578,7 +2558,7 @@
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "235"
     },
     {
         "card_name": "er"
@@ -2599,7 +2579,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "317"
     },
     {
         "card_name": "Collapsing Charges",
@@ -2607,7 +2587,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "316"
     },
     {
         "card_name": "Construct",
@@ -2615,7 +2595,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "307"
     },
     {
         "card_name": "Lotus Bud",
@@ -2623,7 +2603,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "320"
     },
     {
         "card_name": "Manalith",
@@ -2631,7 +2611,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "319"
     },
     {
         "card_name": "Prismatic Lens",
@@ -2639,7 +2619,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "318"
     },
     {
         "card_name": "Scout",
@@ -2647,7 +2627,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "313"
     },
     {
         "card_name": "Thesis",
@@ -2655,7 +2635,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "300"
     },
     {
         "card_name": "Treasure",
@@ -2663,7 +2643,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "308"
     },
     {
         "card_name": "Advisor",
@@ -2671,7 +2651,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "314"
     },
     {
         "card_name": "Banishing Light",
@@ -2679,7 +2659,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "330"
     },
     {
         "card_name": "Cleric",
@@ -2687,7 +2667,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "327"
     },
     {
         "card_name": "Handy Handicraft",
@@ -2695,7 +2675,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "329"
     },
     {
         "card_name": "Knight",
@@ -2703,7 +2683,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "321"
     },
     {
         "card_name": "Elemental",
@@ -2711,7 +2691,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "310"
     },
     {
         "card_name": "Shapeshifter",
@@ -2719,7 +2699,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "315"
     },
     {
         "card_name": "Eye Horror",
@@ -2727,7 +2707,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "311"
     },
     {
         "card_name": "Eye Horror",
@@ -2735,7 +2715,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "312"
     },
     {
         "card_name": "Lingering Necrosis",
@@ -2743,7 +2723,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "331"
     },
     {
         "card_name": "Promised Youth",
@@ -2751,7 +2731,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "305"
     },
     {
         "card_name": "Snake",
@@ -2759,7 +2739,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "324"
     },
     {
         "card_name": "Trespasser's Curse",
@@ -2767,7 +2747,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "326"
     },
     {
         "card_name": "Elemental",
@@ -2775,7 +2755,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "309"
     },
     {
         "card_name": "Force of Savagery",
@@ -2783,7 +2763,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "299"
     },
     {
         "card_name": "Geoskitter Hive",
@@ -2791,7 +2771,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "304"
     },
     {
         "card_name": "Jellyfish",
@@ -2799,7 +2779,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "322"
     },
     {
         "card_name": "Keen Sense",
@@ -2807,7 +2787,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "306"
     },
     {
         "card_name": "Verdant Expanse",
@@ -2815,7 +2795,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "328"
     },
     {
         "card_name": "Wild Growth",
@@ -2823,7 +2803,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "303"
     },
     {
         "card_name": "Ancient Majesty",
@@ -2831,7 +2811,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "302"
     },
     {
         "card_name": "Primordial Might",
@@ -2839,7 +2819,7 @@
         "shape": "token",
         "set": "SPX",
         "rotated": false,
-        "position": ""
+        "position": "301"
     },
     {
         "card_name": "e"

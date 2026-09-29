@@ -1,0 +1,2099 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "144",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/0.jpg"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "146",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/1.jpg"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/2.jpg"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "151",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/3.jpg"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/4.jpg"
+			}
+		},
+		{
+			"name": "Arch-Cavalier",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/5.jpg"
+			}
+		},
+		{
+			"name": "Sailor of the Severed Strait",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Creature — Elf Pirate",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/6.jpg"
+			}
+		},
+		{
+			"name": "Underbelly Uprising",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/7.jpg"
+			}
+		},
+		{
+			"name": "Blow It Up",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/8.jpg"
+			}
+		},
+		{
+			"name": "Renegade Mechanic",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/9.jpg"
+			}
+		},
+		{
+			"name": "Regulate",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/10.jpg"
+			}
+		},
+		{
+			"name": "Fleshripper Griffin",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{B}",
+			"type": "Creature — Griffin",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/11.jpg"
+			}
+		},
+		{
+			"name": "Muck About",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/12.jpg"
+			}
+		},
+		{
+			"name": "Metalcruncher",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Dragon Beast",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/13.jpg"
+			}
+		},
+		{
+			"name": "Quicksilver Steed",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact Creature — Horse Shapeshifter",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/14.jpg"
+			}
+		},
+		{
+			"name": "Nugget of Durendite",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Artifact",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/15.jpg"
+			}
+		},
+		{
+			"name": "Durendite-Plated Anvil",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/16.jpg"
+			}
+		},
+		{
+			"name": "Servocrafting",
+			"rarity": "rare",
+			"mana_cost": "{X}{G}{G}",
+			"type": "Sorcery",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/17.jpg"
+			}
+		},
+		{
+			"name": "Banner Wings",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/18.jpg"
+			}
+		},
+		{
+			"name": "Devastation Generator",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Artifact Creature — Dragon",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/19.jpg"
+			}
+		},
+		{
+			"name": "Traveling Apothecary",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Human Doctor",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/20.jpg"
+			}
+		},
+		{
+			"name": "Exo-Suit Foreman",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact Creature — Human Worker",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/21.jpg"
+			}
+		},
+		{
+			"name": "Rogue Bombardier",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Human Rogue",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/22.jpg"
+			}
+		},
+		{
+			"name": "Forbidden Research",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Artifact — Book",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/23.jpg"
+			}
+		},
+		{
+			"name": "House de Luc Loyalist",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/24.jpg"
+			}
+		},
+		{
+			"name": "Break-Laws, Servo Liberator",
+			"rarity": "rare",
+			"mana_cost": "{6}",
+			"type": "Legendary Artifact Creature — Servo Rogue",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/25.jpg"
+			}
+		},
+		{
+			"name": "Weapons Stockpile",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Artifact",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/26.jpg"
+			}
+		},
+		{
+			"name": "Bishop of Transhumanism",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Artifact Creature — Cyborg Angel",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/27.jpg"
+			}
+		},
+		{
+			"name": "Prostheticycle",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Artifact — Equipment",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/28.jpg"
+			}
+		},
+		{
+			"name": "Iterated Evolution",
+			"rarity": "rare",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/29.jpg"
+			}
+		},
+		{
+			"name": "The Mage-Beast of Erablis",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Legendary Creature — Sphinx Wizard",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/30.jpg"
+			}
+		},
+		{
+			"name": "Debased Cavalier",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Creature — Skeleton Knight",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/31.jpg"
+			}
+		},
+		{
+			"name": "Bile Troll",
+			"rarity": "rare",
+			"mana_cost": "{4}{B}",
+			"type": "Creature — Troll",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/32.jpg"
+			}
+		},
+		{
+			"name": "Hulldog",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Artifact Creature — Dog",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/33.jpg"
+			}
+		},
+		{
+			"name": "Drifting Hulk",
+			"rarity": "rare",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Artifact Creature — Serpent Construct",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/34.jpg"
+			}
+		},
+		{
+			"name": "Lumen Mite",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Artifact Creature — Insect",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/35.jpg"
+			}
+		},
+		{
+			"name": "Gatebreaker Hammer",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact — Equipment",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/36.jpg"
+			}
+		},
+		{
+			"name": "Erablis Explorator",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Artifact Creature — Servo Ranger",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/37.jpg"
+			}
+		},
+		{
+			"name": "Steel-Shell Tarasque",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Dragon Beast",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/38.jpg"
+			}
+		},
+		{
+			"name": "Derelict Farmhand",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Artifact Creature — Servo Scarecrow",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/39.jpg"
+			}
+		},
+		{
+			"name": "Stasis Grenade",
+			"rarity": "rare",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/40.jpg"
+			}
+		},
+		{
+			"name": "Flood of Inspiration",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{U}",
+			"type": "Sorcery",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/41.jpg"
+			}
+		},
+		{
+			"name": "Overclocked Courier",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Artifact Creature — Servo Worker",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/42.jpg"
+			}
+		},
+		{
+			"name": "Prime Minister Marchant",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Legendary Creature — Human Advisor",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/43.jpg"
+			}
+		},
+		{
+			"name": "Critical Mishap",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Sorcery",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/44.jpg"
+			}
+		},
+		{
+			"name": "Abyssal Hydra",
+			"rarity": "rare",
+			"mana_cost": "{B}{G}",
+			"type": "Creature — Hydra Fish",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/45.jpg"
+			}
+		},
+		{
+			"name": "Crapshoot",
+			"rarity": "rare",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/46.jpg"
+			}
+		},
+		{
+			"name": "Mechanicus Maximus",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{R}",
+			"type": "Legendary Artifact Creature — Servo Giant",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/47.jpg"
+			}
+		},
+		{
+			"name": "Gilded Champion",
+			"rarity": "rare",
+			"mana_cost": "{3}",
+			"type": "Artifact Creature — Servo Soldier",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/48.jpg"
+			}
+		},
+		{
+			"name": "Patriarch of House de Luc",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/49.jpg"
+			}
+		},
+		{
+			"name": "Tear the Veil",
+			"rarity": "mythic",
+			"mana_cost": "{5}{W}{B}{G}",
+			"type": "Sorcery",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/50.jpg"
+			}
+		},
+		{
+			"name": "Prestigious Horse",
+			"rarity": "mythic",
+			"mana_cost": "{G}",
+			"type": "Creature — Horse",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/51.jpg"
+			}
+		},
+		{
+			"name": "Greywater Foundry",
+			"rarity": "mythic",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/52.jpg"
+			}
+		},
+		{
+			"name": "Influx of Chaos",
+			"rarity": "mythic",
+			"mana_cost": "{X}{B}{B}{R}",
+			"type": "Sorcery",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/53.jpg"
+			}
+		},
+		{
+			"name": "Tickelion",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact Creature — Servo Rogue",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/54.jpg"
+			}
+		},
+		{
+			"name": "Eerie Watcher",
+			"rarity": "uncommon",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/55.jpg"
+			}
+		},
+		{
+			"name": "Protothopter",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Artifact Creature — Thopter",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/56.jpg"
+			}
+		},
+		{
+			"name": "Rifled Crossbow",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Artifact — Equipment",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/57.jpg"
+			}
+		},
+		{
+			"name": "Interrogator's Claws",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Artifact — Equipment",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/58.jpg"
+			}
+		},
+		{
+			"name": "Icefall Gargoyle",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Artifact Creature — Gargoyle",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/59.jpg"
+			}
+		},
+		{
+			"name": "Edmon de Luc",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Legendary Planeswalker — Edmon",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/60.jpg"
+			}
+		},
+		{
+			"name": "Toy Soldiers",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/61.jpg"
+			}
+		},
+		{
+			"name": "Inventor's Workstation",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Artifact",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/62.jpg"
+			}
+		},
+		{
+			"name": "Enille, the First Dragonborn",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Creature — Dragon Lizard Advisor",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/63.jpg"
+			}
+		},
+		{
+			"name": "Gevau, the First Gnoll",
+			"rarity": "rare",
+			"mana_cost": "{R}{R}",
+			"type": "Legendary Creature — Gnoll Artificer",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/64.jpg"
+			}
+		},
+		{
+			"name": "Chut, the First Nezumi",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Legendary Creature — Rat Assassin",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/65.jpg"
+			}
+		},
+		{
+			"name": "Tham, the First Merfolk",
+			"rarity": "rare",
+			"mana_cost": "{U}{U}",
+			"type": "Legendary Creature — Merfolk Warrior",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/66.jpg"
+			}
+		},
+		{
+			"name": "Recul, the First Aven",
+			"rarity": "rare",
+			"mana_cost": "{W}{W}",
+			"type": "Legendary Creature — Bird Advisor",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/67.jpg"
+			}
+		},
+		{
+			"name": "Luddism",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Sorcery",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/68.jpg"
+			}
+		},
+		{
+			"name": "Artisan's Boots",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact — Equipment",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/69.jpg"
+			}
+		},
+		{
+			"name": "Bad Batch",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/70.jpg"
+			}
+		},
+		{
+			"name": "Here Comes the Train",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Sorcery",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/71.jpg"
+			}
+		},
+		{
+			"name": "Parliament Guards",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Servo Soldier",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/72.jpg"
+			}
+		},
+		{
+			"name": "Kick in the Head",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/73.jpg"
+			}
+		},
+		{
+			"name": "Preacher of the Machine",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Artifact Creature — Cyborg Cleric",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/74.jpg"
+			}
+		},
+		{
+			"name": "Engine Hauler",
+			"rarity": "common",
+			"mana_cost": "{X}{U}",
+			"type": "Artifact Creature — Servo Worker",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/75.jpg"
+			}
+		},
+		{
+			"name": "Engine of War",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R}",
+			"type": "Artifact Creature — Servo Berserker",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/76.jpg"
+			}
+		},
+		{
+			"name": "Prototype Handcannon",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Artifact — Equipment",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/77.jpg"
+			}
+		},
+		{
+			"name": "Boulder Lugger",
+			"rarity": "common",
+			"mana_cost": "{6}{G}",
+			"type": "Artifact Creature — Servo Giant Worker",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/78.jpg"
+			}
+		},
+		{
+			"name": "Democratic Processor",
+			"rarity": "rare",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/79.jpg"
+			}
+		},
+		{
+			"name": "Unionized Worker",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Artifact Creature — Servo Giant Worker",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/80.jpg"
+			}
+		},
+		{
+			"name": "Mobile Jail",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Artifact",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/81.jpg"
+			}
+		},
+		{
+			"name": "Power Sword",
+			"rarity": "rare",
+			"mana_cost": "{1}",
+			"type": "Artifact — Equipment",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/82.jpg"
+			}
+		},
+		{
+			"name": "Lyon, Bringer of Artifice",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Legendary Planeswalker — Lyon",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/83.jpg"
+			}
+		},
+		{
+			"name": "Servo Construct",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Servo Construct",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/84.jpg"
+			}
+		},
+		{
+			"name": "Servo",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Servo",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/85.jpg"
+			}
+		},
+		{
+			"name": "Treasure",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Treasure",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/86.jpg"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/87.jpg"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/88.jpg"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "148",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/89.jpg"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/90.jpg"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "152",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/91.jpg"
+			}
+		},
+		{
+			"name": "Blade-Leg Automaton",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/92.jpg"
+			}
+		},
+		{
+			"name": "Towering Warlord",
+			"rarity": "rare",
+			"mana_cost": "{5}{W}",
+			"type": "Artifact Creature — Servo Giant Soldier",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/93.jpg"
+			}
+		},
+		{
+			"name": "Mirrormuck",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Ooze",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/94.jpg"
+			}
+		},
+		{
+			"name": "Deep-Sea Salvager",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature — Servo Scout",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/95.jpg"
+			}
+		},
+		{
+			"name": "Into the Furnace",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/96.jpg"
+			}
+		},
+		{
+			"name": "Durendite Railblazer",
+			"rarity": "rare",
+			"mana_cost": "{5}{G}{G}{G}",
+			"type": "Artifact Creature — Servo Construct",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/97.jpg"
+			}
+		},
+		{
+			"name": "Armor-Piercing Shot",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/98.jpg"
+			}
+		},
+		{
+			"name": "Whimsical Scholar",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/99.jpg"
+			}
+		},
+		{
+			"name": "Brutal Rebuke",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/100.jpg"
+			}
+		},
+		{
+			"name": "Cybernetic Zealot",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Human Warrior",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/101.jpg"
+			}
+		},
+		{
+			"name": "In Need of Repair",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Instant",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/102.jpg"
+			}
+		},
+		{
+			"name": "Construct",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact Creature — Construct",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/103.jpg"
+			}
+		},
+		{
+			"name": "Knight of Grand Rosige",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{W}",
+			"type": "Artifact Creature — Servo Knight",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/104.jpg"
+			}
+		},
+		{
+			"name": "Rosige Skywatcher",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Human Artificer Scout",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/105.jpg"
+			}
+		},
+		{
+			"name": "Monster Anatomist",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Artifact Creature — Servo Scientist",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/106.jpg"
+			}
+		},
+		{
+			"name": "Wrath of the Monstrous",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/107.jpg"
+			}
+		},
+		{
+			"name": "Veteran of Erablis",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Human Worker",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/108.jpg"
+			}
+		},
+		{
+			"name": "Clue",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Clue",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/109.jpg"
+			}
+		},
+		{
+			"name": "Smuggler's Warehouse",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/110.jpg"
+			}
+		},
+		{
+			"name": "Awe-Inspiring Blade",
+			"rarity": "rare",
+			"mana_cost": "{3}",
+			"type": "Artifact — Equipment",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/111.jpg"
+			}
+		},
+		{
+			"name": "Cluttered Desk",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/112.jpg"
+			}
+		},
+		{
+			"name": "Crude Ironworks",
+			"rarity": "uncommon",
+			"mana_cost": "{4}",
+			"type": "Artifact",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/113.jpg"
+			}
+		},
+		{
+			"name": "Unregulated Testbed",
+			"rarity": "rare",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/114.jpg"
+			}
+		},
+		{
+			"name": "Gargantuan Glowsnail",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Snail",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/115.jpg"
+			}
+		},
+		{
+			"name": "Rock 'Em, Sock 'Em",
+			"rarity": "common",
+			"mana_cost": "{4}{G}",
+			"type": "Instant",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/116.jpg"
+			}
+		},
+		{
+			"name": "More Workers than Work",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Sorcery",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/117.jpg"
+			}
+		},
+		{
+			"name": "Squeaky Mouser",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Cat",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/118.jpg"
+			}
+		},
+		{
+			"name": "Servocrafter's Station",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Artifact",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/119.jpg"
+			}
+		},
+		{
+			"name": "Giant Larva",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Insect",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/120.jpg"
+			}
+		},
+		{
+			"name": "Griffin Hatchling",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Creature — Griffin",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/121.jpg"
+			}
+		},
+		{
+			"name": "Ousted Scion",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Human Knight",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/122.jpg"
+			}
+		},
+		{
+			"name": "Duress",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/123.jpg"
+			}
+		},
+		{
+			"name": "Iridescent Concoction",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/124.jpg"
+			}
+		},
+		{
+			"name": "Pungent Concoction",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/125.jpg"
+			}
+		},
+		{
+			"name": "Volatile Concoction",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "132",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/126.jpg"
+			}
+		},
+		{
+			"name": "Luminous Concoction",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/127.jpg"
+			}
+		},
+		{
+			"name": "Glutinous Concoction",
+			"rarity": "common",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/128.jpg"
+			}
+		},
+		{
+			"name": "Elven Shipwreck",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact — Clue",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/129.jpg"
+			}
+		},
+		{
+			"name": "Gevau's Warbeast",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact Creature — Wolf",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/130.jpg"
+			}
+		},
+		{
+			"name": "Armored Personnel",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Artifact Creature — Servo Soldier",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/131.jpg"
+			}
+		},
+		{
+			"name": "Tarasque Prowler",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{G}",
+			"type": "Creature — Dragon Lizard",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/132.jpg"
+			}
+		},
+		{
+			"name": "Ornate Wanderers",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Artifact Creature — Servo Rogue",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/133.jpg"
+			}
+		},
+		{
+			"name": "Necroartifice Behemoth",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Artifact Creature — Zombie Servo Giant",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/134.jpg"
+			}
+		},
+		{
+			"name": "Mistig Landwatcher",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}",
+			"type": "Creature — Elf Scout",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/135.jpg"
+			}
+		},
+		{
+			"name": "Sphinx's Revelation",
+			"rarity": "rare",
+			"mana_cost": "{X}{W}{U}{U}",
+			"type": "Instant",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/136.jpg"
+			}
+		},
+		{
+			"name": "Democracy's Warden",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Artifact Creature — Servo Knight",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/137.jpg"
+			}
+		},
+		{
+			"name": "Hydraulic Hauler",
+			"rarity": "rare",
+			"mana_cost": "{G}{W}",
+			"type": "Artifact — Equipment",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/138.jpg"
+			}
+		},
+		{
+			"name": "Jet Engineer",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Creature — Human Artificer",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/139.jpg"
+			}
+		},
+		{
+			"name": "Foundry Crusher",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{G}",
+			"type": "Artifact Creature — Servo Construct",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/140.jpg"
+			}
+		},
+		{
+			"name": "Witness of Cycles",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Creature — Faerie",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/141.jpg"
+			}
+		},
+		{
+			"name": "Black Lotus",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/142.jpg"
+			}
+		},
+		{
+			"name": "Knightwatch Sapper",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Ranger",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/143.jpg"
+			}
+		},
+		{
+			"name": "Gateway Researcher",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact Creature — Scout",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/144.jpg"
+			}
+		},
+		{
+			"name": "Blindside",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{U}",
+			"type": "Instant",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/145.jpg"
+			}
+		},
+		{
+			"name": "Horseplay",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/146.jpg"
+			}
+		},
+		{
+			"name": "Rooster Wrangling",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/147.jpg"
+			}
+		},
+		{
+			"name": "Underworld Forge",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/148.jpg"
+			}
+		},
+		{
+			"name": "Worker",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Worker",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/149.jpg"
+			}
+		},
+		{
+			"name": "Spirit",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Spirit",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/150.jpg"
+			}
+		},
+		{
+			"name": "Bird",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Bird",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/151.jpg"
+			}
+		},
+		{
+			"name": "Deserted Trail",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/152.jpg"
+			}
+		},
+		{
+			"name": "Game Trail",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/153.jpg"
+			}
+		},
+		{
+			"name": "Choked Estuary",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/154.jpg"
+			}
+		},
+		{
+			"name": "Port Town",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/155.jpg"
+			}
+		},
+		{
+			"name": "Foreboding Ruins",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/156.jpg"
+			}
+		},
+		{
+			"name": "Legacy Foundations",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/157.jpg"
+			}
+		},
+		{
+			"name": "Imperial Barracks",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/158.jpg"
+			}
+		},
+		{
+			"name": "Horizon of Origins",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/159.jpg"
+			}
+		},
+		{
+			"name": "Flourishing Waterways",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/160.jpg"
+			}
+		},
+		{
+			"name": "Fortified Village",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://leetwizard.github.io/sets/ORD-files/img/161.jpg"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Underbelly Uprising
+	2 Blow It Up
+	2 Quicksilver Steed
+	2 Servocrafting
+	2 Devastation Generator
+	2 Exo-Suit Foreman
+	2 Forbidden Research
+	2 Break-Laws, Servo Liberator
+	2 Weapons Stockpile
+	1 Bishop of Transhumanism
+	2 Iterated Evolution
+	1 The Mage-Beast of Erablis
+	2 Bile Troll
+	2 Drifting Hulk
+	2 Steel-Shell Tarasque
+	2 Derelict Farmhand
+	2 Stasis Grenade
+	2 Flood of Inspiration
+	2 Prime Minister Marchant
+	2 Abyssal Hydra
+	2 Crapshoot
+	2 Mechanicus Maximus
+	2 Gilded Champion
+	1 Tear the Veil
+	1 Prestigious Horse
+	1 Greywater Foundry
+	1 Influx of Chaos
+	2 Interrogator's Claws
+	2 Icefall Gargoyle
+	1 Edmon de Luc
+	2 Enille, the First Dragonborn
+	2 Gevau, the First Gnoll
+	2 Chut, the First Nezumi
+	2 Tham, the First Merfolk
+	2 Recul, the First Aven
+	2 Luddism
+	1 Engine of War
+	2 Democratic Processor
+	2 Power Sword
+	1 Lyon, Bringer of Artifice
+	2 Towering Warlord
+	2 Mirrormuck
+	2 Durendite Railblazer
+	2 Wrath of the Monstrous
+	2 Awe-Inspiring Blade
+	2 Unregulated Testbed
+	2 Sphinx's Revelation
+	2 Democracy's Warden
+	2 Hydraulic Hauler
+	2 Jet Engineer
+	2 Foundry Crusher
+	1 Witness of Cycles
+	2 Underworld Forge
+[uncommon(3)]
+	4 Arch-Cavalier
+	4 Sailor of the Severed Strait
+	4 Fleshripper Griffin
+	4 Metalcruncher
+	4 Durendite-Plated Anvil
+	4 Banner Wings
+	4 Traveling Apothecary
+	4 Rogue Bombardier
+	4 House de Luc Loyalist
+	4 Prostheticycle
+	4 Debased Cavalier
+	4 Hulldog
+	4 Gatebreaker Hammer
+	4 Overclocked Courier
+	4 Critical Mishap
+	4 Patriarch of House de Luc
+	4 Tickelion
+	4 Eerie Watcher
+	4 Here Comes the Train
+	4 Preacher of the Machine
+	4 Prototype Handcannon
+	4 Unionized Worker
+	4 Mobile Jail
+	4 Deep-Sea Salvager
+	4 Knight of Grand Rosige
+	4 Rosige Skywatcher
+	4 Monster Anatomist
+	4 Veteran of Erablis
+	4 Smuggler's Warehouse
+	4 Crude Ironworks
+	4 Armored Personnel
+	4 Tarasque Prowler
+	4 Ornate Wanderers
+	4 Necroartifice Behemoth
+	4 Mistig Landwatcher
+	4 Knightwatch Sapper
+	4 Gateway Researcher
+	4 Blindside
+	4 Horseplay
+	4 Rooster Wrangling
+	4 Deserted Trail
+	4 Game Trail
+	4 Choked Estuary
+	4 Port Town
+	4 Foreboding Ruins
+	4 Legacy Foundations
+	4 Imperial Barracks
+	4 Horizon of Origins
+	4 Flourishing Waterways
+	4 Fortified Village
+[common(6)]
+	8 Renegade Mechanic
+	8 Regulate
+	8 Muck About
+	8 Nugget of Durendite
+	8 Lumen Mite
+	8 Erablis Explorator
+	8 Protothopter
+	8 Rifled Crossbow
+	8 Toy Soldiers
+	8 Inventor's Workstation
+	8 Artisan's Boots
+	8 Bad Batch
+	8 Parliament Guards
+	8 Kick in the Head
+	8 Engine Hauler
+	8 Boulder Lugger
+	8 Blade-Leg Automaton
+	8 Into the Furnace
+	8 Armor-Piercing Shot
+	8 Whimsical Scholar
+	8 Brutal Rebuke
+	8 Cybernetic Zealot
+	8 In Need of Repair
+	8 Cluttered Desk
+	8 Gargantuan Glowsnail
+	8 Rock 'Em, Sock 'Em
+	8 More Workers than Work
+	8 Squeaky Mouser
+	8 Servocrafter's Station
+	8 Giant Larva
+	8 Griffin Hatchling
+	8 Ousted Scion
+	8 Duress
+	8 Iridescent Concoction
+	8 Pungent Concoction
+	8 Volatile Concoction
+	8 Luminous Concoction
+	8 Glutinous Concoction
+	8 Elven Shipwreck
+	8 Gevau's Warbeast
+[common | masterpiece(1)]
+	8 Renegade Mechanic
+	8 Regulate
+	8 Muck About
+	8 Nugget of Durendite
+	8 Lumen Mite
+	8 Erablis Explorator
+	8 Protothopter
+	8 Rifled Crossbow
+	8 Toy Soldiers
+	8 Inventor's Workstation
+	8 Artisan's Boots
+	8 Bad Batch
+	8 Parliament Guards
+	8 Kick in the Head
+	8 Engine Hauler
+	8 Boulder Lugger
+	8 Blade-Leg Automaton
+	8 Into the Furnace
+	8 Armor-Piercing Shot
+	8 Whimsical Scholar
+	8 Brutal Rebuke
+	8 Cybernetic Zealot
+	8 In Need of Repair
+	8 Cluttered Desk
+	8 Gargantuan Glowsnail
+	8 Rock 'Em, Sock 'Em
+	8 More Workers than Work
+	8 Squeaky Mouser
+	8 Servocrafter's Station
+	8 Giant Larva
+	8 Griffin Hatchling
+	8 Ousted Scion
+	8 Duress
+	8 Iridescent Concoction
+	8 Pungent Concoction
+	8 Volatile Concoction
+	8 Luminous Concoction
+	8 Glutinous Concoction
+	8 Elven Shipwreck
+	8 Gevau's Warbeast
+[foil(1)]
+	6 Arch-Cavalier
+	6 Sailor of the Severed Strait
+	2 Underbelly Uprising
+	2 Blow It Up
+	12 Renegade Mechanic
+	12 Regulate
+	6 Fleshripper Griffin
+	12 Muck About
+	6 Metalcruncher
+	2 Quicksilver Steed
+	12 Nugget of Durendite
+	6 Durendite-Plated Anvil
+	2 Servocrafting
+	6 Banner Wings
+	2 Devastation Generator
+	6 Traveling Apothecary
+	2 Exo-Suit Foreman
+	6 Rogue Bombardier
+	2 Forbidden Research
+	6 House de Luc Loyalist
+	2 Break-Laws, Servo Liberator
+	2 Weapons Stockpile
+	1 Bishop of Transhumanism
+	6 Prostheticycle
+	2 Iterated Evolution
+	1 The Mage-Beast of Erablis
+	6 Debased Cavalier
+	2 Bile Troll
+	6 Hulldog
+	2 Drifting Hulk
+	12 Lumen Mite
+	6 Gatebreaker Hammer
+	12 Erablis Explorator
+	2 Steel-Shell Tarasque
+	2 Derelict Farmhand
+	2 Stasis Grenade
+	2 Flood of Inspiration
+	6 Overclocked Courier
+	2 Prime Minister Marchant
+	6 Critical Mishap
+	2 Abyssal Hydra
+	2 Crapshoot
+	2 Mechanicus Maximus
+	2 Gilded Champion
+	6 Patriarch of House de Luc
+	1 Tear the Veil
+	1 Prestigious Horse
+	1 Greywater Foundry
+	1 Influx of Chaos
+	6 Tickelion
+	6 Eerie Watcher
+	12 Protothopter
+	12 Rifled Crossbow
+	2 Interrogator's Claws
+	2 Icefall Gargoyle
+	1 Edmon de Luc
+	12 Toy Soldiers
+	12 Inventor's Workstation
+	2 Enille, the First Dragonborn
+	2 Gevau, the First Gnoll
+	2 Chut, the First Nezumi
+	2 Tham, the First Merfolk
+	2 Recul, the First Aven
+	2 Luddism
+	12 Artisan's Boots
+	12 Bad Batch
+	6 Here Comes the Train
+	12 Parliament Guards
+	12 Kick in the Head
+	6 Preacher of the Machine
+	12 Engine Hauler
+	1 Engine of War
+	6 Prototype Handcannon
+	12 Boulder Lugger
+	2 Democratic Processor
+	6 Unionized Worker
+	6 Mobile Jail
+	2 Power Sword
+	1 Lyon, Bringer of Artifice
+	12 Blade-Leg Automaton
+	2 Towering Warlord
+	2 Mirrormuck
+	6 Deep-Sea Salvager
+	12 Into the Furnace
+	2 Durendite Railblazer
+	12 Armor-Piercing Shot
+	12 Whimsical Scholar
+	12 Brutal Rebuke
+	12 Cybernetic Zealot
+	12 In Need of Repair
+	6 Knight of Grand Rosige
+	6 Rosige Skywatcher
+	6 Monster Anatomist
+	2 Wrath of the Monstrous
+	6 Veteran of Erablis
+	6 Smuggler's Warehouse
+	2 Awe-Inspiring Blade
+	12 Cluttered Desk
+	6 Crude Ironworks
+	2 Unregulated Testbed
+	12 Gargantuan Glowsnail
+	12 Rock 'Em, Sock 'Em
+	12 More Workers than Work
+	12 Squeaky Mouser
+	12 Servocrafter's Station
+	12 Giant Larva
+	12 Griffin Hatchling
+	12 Ousted Scion
+	12 Duress
+	12 Iridescent Concoction
+	12 Pungent Concoction
+	12 Volatile Concoction
+	12 Luminous Concoction
+	12 Glutinous Concoction
+	12 Elven Shipwreck
+	12 Gevau's Warbeast
+	6 Armored Personnel
+	6 Tarasque Prowler
+	6 Ornate Wanderers
+	6 Necroartifice Behemoth
+	6 Mistig Landwatcher
+	2 Sphinx's Revelation
+	2 Democracy's Warden
+	2 Hydraulic Hauler
+	2 Jet Engineer
+	2 Foundry Crusher
+	1 Witness of Cycles
+	6 Knightwatch Sapper
+	6 Gateway Researcher
+	6 Blindside
+	6 Horseplay
+	6 Rooster Wrangling
+	2 Underworld Forge
+	6 Deserted Trail
+	6 Game Trail
+	6 Choked Estuary
+	6 Port Town
+	6 Foreboding Ruins
+	6 Legacy Foundations
+	6 Imperial Barracks
+	6 Horizon of Origins
+	6 Flourishing Waterways
+	6 Fortified Village
+[wildcard(1)]
+	15 Arch-Cavalier
+	15 Sailor of the Severed Strait
+	7 Underbelly Uprising
+	7 Blow It Up
+	6 Renegade Mechanic
+	6 Regulate
+	15 Fleshripper Griffin
+	6 Muck About
+	15 Metalcruncher
+	7 Quicksilver Steed
+	6 Nugget of Durendite
+	15 Durendite-Plated Anvil
+	7 Servocrafting
+	15 Banner Wings
+	7 Devastation Generator
+	15 Traveling Apothecary
+	7 Exo-Suit Foreman
+	15 Rogue Bombardier
+	7 Forbidden Research
+	15 House de Luc Loyalist
+	7 Break-Laws, Servo Liberator
+	7 Weapons Stockpile
+	4 Bishop of Transhumanism
+	15 Prostheticycle
+	7 Iterated Evolution
+	4 The Mage-Beast of Erablis
+	15 Debased Cavalier
+	7 Bile Troll
+	15 Hulldog
+	7 Drifting Hulk
+	6 Lumen Mite
+	15 Gatebreaker Hammer
+	6 Erablis Explorator
+	7 Steel-Shell Tarasque
+	7 Derelict Farmhand
+	7 Stasis Grenade
+	7 Flood of Inspiration
+	15 Overclocked Courier
+	7 Prime Minister Marchant
+	15 Critical Mishap
+	7 Abyssal Hydra
+	7 Crapshoot
+	7 Mechanicus Maximus
+	7 Gilded Champion
+	15 Patriarch of House de Luc
+	4 Tear the Veil
+	4 Prestigious Horse
+	4 Greywater Foundry
+	4 Influx of Chaos
+	15 Tickelion
+	15 Eerie Watcher
+	6 Protothopter
+	6 Rifled Crossbow
+	7 Interrogator's Claws
+	7 Icefall Gargoyle
+	4 Edmon de Luc
+	6 Toy Soldiers
+	6 Inventor's Workstation
+	7 Enille, the First Dragonborn
+	7 Gevau, the First Gnoll
+	7 Chut, the First Nezumi
+	7 Tham, the First Merfolk
+	7 Recul, the First Aven
+	7 Luddism
+	6 Artisan's Boots
+	6 Bad Batch
+	15 Here Comes the Train
+	6 Parliament Guards
+	6 Kick in the Head
+	15 Preacher of the Machine
+	6 Engine Hauler
+	4 Engine of War
+	15 Prototype Handcannon
+	6 Boulder Lugger
+	7 Democratic Processor
+	15 Unionized Worker
+	15 Mobile Jail
+	7 Power Sword
+	4 Lyon, Bringer of Artifice
+	6 Blade-Leg Automaton
+	7 Towering Warlord
+	7 Mirrormuck
+	15 Deep-Sea Salvager
+	6 Into the Furnace
+	7 Durendite Railblazer
+	6 Armor-Piercing Shot
+	6 Whimsical Scholar
+	6 Brutal Rebuke
+	6 Cybernetic Zealot
+	6 In Need of Repair
+	15 Knight of Grand Rosige
+	15 Rosige Skywatcher
+	15 Monster Anatomist
+	7 Wrath of the Monstrous
+	15 Veteran of Erablis
+	15 Smuggler's Warehouse
+	7 Awe-Inspiring Blade
+	6 Cluttered Desk
+	15 Crude Ironworks
+	7 Unregulated Testbed
+	6 Gargantuan Glowsnail
+	6 Rock 'Em, Sock 'Em
+	6 More Workers than Work
+	6 Squeaky Mouser
+	6 Servocrafter's Station
+	6 Giant Larva
+	6 Griffin Hatchling
+	6 Ousted Scion
+	6 Duress
+	6 Iridescent Concoction
+	6 Pungent Concoction
+	6 Volatile Concoction
+	6 Luminous Concoction
+	6 Glutinous Concoction
+	6 Elven Shipwreck
+	6 Gevau's Warbeast
+	15 Armored Personnel
+	15 Tarasque Prowler
+	15 Ornate Wanderers
+	15 Necroartifice Behemoth
+	15 Mistig Landwatcher
+	7 Sphinx's Revelation
+	7 Democracy's Warden
+	7 Hydraulic Hauler
+	7 Jet Engineer
+	7 Foundry Crusher
+	4 Witness of Cycles
+	15 Knightwatch Sapper
+	15 Gateway Researcher
+	15 Blindside
+	15 Horseplay
+	15 Rooster Wrangling
+	7 Underworld Forge
+	15 Deserted Trail
+	15 Game Trail
+	15 Choked Estuary
+	15 Port Town
+	15 Foreboding Ruins
+	15 Legacy Foundations
+	15 Imperial Barracks
+	15 Horizon of Origins
+	15 Flourishing Waterways
+	15 Fortified Village

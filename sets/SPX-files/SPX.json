@@ -1,10 +1,11 @@
 ﻿{
     "name": "Splendor of Excelsior",
     "formats": "",
-    "trimmed": "n",
     "image_type": "jpg",
     "draft_structure": "play booster",
     "unpreviewed": "card back",
+    "image_name": "position",
+    "v_mana": "",
     "cards": [
         {
             "card_name": "Expedition Chaperone",
@@ -22,6 +23,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alex Konstad",
+            "alias": "",
+            "position": "0",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -40,6 +44,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Vincent Powell",
+            "alias": "",
+            "position": "1",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -58,6 +65,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Maros Manhardt",
+            "alias": "",
+            "position": "2",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -76,6 +86,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Markus Stadlober",
+            "alias": "",
+            "position": "3",
+            "rotated": false,
             "notes": "!tag Oxidaat"
         },
         {
@@ -94,6 +107,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Julio Rocha",
+            "alias": "",
+            "position": "4",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -112,6 +128,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Satoru Wada",
+            "alias": "",
+            "position": "5",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -130,6 +149,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Toby Fox",
+            "alias": "",
+            "position": "6",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -148,6 +170,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Rocco Anatoarpia",
+            "alias": "",
+            "position": "7",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -166,6 +191,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Organhound",
+            "alias": "",
+            "position": "8",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -184,6 +212,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Carson Lowmiller",
+            "alias": "",
+            "position": "9",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -202,7 +233,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Giovanni Maisto",
-            "notes": ""
+            "alias": "",
+            "position": "10",
+            "rotated": false,
+            "notes": "!tag cantrip"
         },
         {
             "card_name": "Whispering Ancient",
@@ -220,6 +254,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Martin Roca",
+            "alias": "",
+            "position": "11",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -238,6 +275,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ziuk (Edu Quiza)",
+            "alias": "",
+            "position": "12",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -256,6 +296,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Kurocyou",
+            "alias": "",
+            "position": "13",
+            "rotated": false,
             "notes": "!tag Khasan"
         },
         {
@@ -274,6 +317,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sony-Shock",
+            "alias": "",
+            "position": "14",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -292,6 +338,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Feng Guo",
+            "alias": "",
+            "position": "15",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -310,6 +359,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nutchapol Thitinunthakorn",
+            "alias": "",
+            "position": "16",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -328,6 +380,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Graey Erb",
+            "alias": "",
+            "position": "17",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -346,6 +401,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "GGac",
+            "alias": "",
+            "position": "18",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -364,6 +422,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Darya Bler",
+            "alias": "",
+            "position": "19",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -382,6 +443,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Xia Chenjie",
+            "alias": "",
+            "position": "20",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -400,6 +464,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Jen Santos",
+            "alias": "",
+            "position": "21",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -418,6 +485,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ulfr Larynsson",
+            "alias": "",
+            "position": "22",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -436,6 +506,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sandara",
+            "alias": "",
+            "position": "23",
+            "rotated": false,
             "notes": "RiddleSolver"
         },
         {
@@ -454,6 +527,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Olivia Selbee",
+            "alias": "",
+            "position": "24",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -472,6 +548,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Irina Nordsol Kuzmina",
+            "alias": "",
+            "position": "25",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -490,6 +569,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alexandre Honore",
+            "alias": "",
+            "position": "26",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -508,6 +590,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Yann Simon_Damdeo",
+            "alias": "",
+            "position": "27",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -526,6 +611,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Kevin Sidharta",
+            "alias": "",
+            "position": "28",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -544,6 +632,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Kitt Lapena (Scarypet)",
+            "alias": "",
+            "position": "29",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -562,6 +653,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Yan Yatsunskiy",
+            "alias": "",
+            "position": "30",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -580,6 +674,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Anato Finnstark",
+            "alias": "",
+            "position": "31",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -598,6 +695,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Chris Jono",
+            "alias": "",
+            "position": "32",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -616,6 +716,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Opus Artz",
+            "alias": "",
+            "position": "33",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -634,6 +737,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Gukkhwa",
+            "alias": "",
+            "position": "34",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -652,6 +758,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nimloth87",
+            "alias": "",
+            "position": "35",
+            "rotated": false,
             "notes": "!tag Khasan"
         },
         {
@@ -670,6 +779,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alexandre Cano Rodriguez",
+            "alias": "",
+            "position": "36",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -688,6 +800,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Michele Parisi",
+            "alias": "",
+            "position": "37",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -706,6 +821,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Exellero",
+            "alias": "",
+            "position": "38",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -724,6 +842,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sam Yang",
+            "alias": "",
+            "position": "39",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -742,6 +863,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Renie Aganchyan",
+            "alias": "",
+            "position": "40",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -760,6 +884,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tuomas Korpi",
+            "alias": "",
+            "position": "41",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -778,6 +905,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Maros Manhardt",
+            "alias": "",
+            "position": "42",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -796,6 +926,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Peter Xiao",
+            "alias": "",
+            "position": "43",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -814,6 +947,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Cam Floyd",
+            "alias": "",
+            "position": "44",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -832,6 +968,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Mateusz Wisniewski",
+            "alias": "",
+            "position": "45",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -850,6 +989,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Vera Velichko",
+            "alias": "",
+            "position": "46",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -868,6 +1010,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Kamaliah Z",
+            "alias": "",
+            "position": "47",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -886,6 +1031,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Travis Fam",
+            "alias": "",
+            "position": "48",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -904,6 +1052,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Giovanni Fim",
+            "alias": "",
+            "position": "49",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -922,6 +1073,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Aleksa Drageljevic",
+            "alias": "",
+            "position": "50",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -940,6 +1094,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Hinchel Or",
+            "alias": "",
+            "position": "51",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -958,6 +1115,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alexander Davtyan",
+            "alias": "",
+            "position": "52",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -976,6 +1136,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Octavio Cordova",
+            "alias": "",
+            "position": "53",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -994,6 +1157,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Victor Garcia",
+            "alias": "",
+            "position": "54",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1012,6 +1178,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Biagio D Alessandro",
+            "alias": "",
+            "position": "55",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1030,6 +1199,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Chrisnazgul",
+            "alias": "",
+            "position": "56",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1048,7 +1220,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Eran Fowler",
-            "notes": ""
+            "alias": "",
+            "position": "57",
+            "rotated": false,
+            "notes": "!tag wishlist"
         },
         {
             "card_name": "Masks on Blank Canvas",
@@ -1066,6 +1241,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Zuzanna Wuzyk",
+            "alias": "",
+            "position": "58",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1084,6 +1262,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "William Thomy",
+            "alias": "",
+            "position": "59",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1102,6 +1283,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Carson Lowmiller",
+            "alias": "",
+            "position": "60",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1120,6 +1304,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Andrew Pokhalchuk",
+            "alias": "",
+            "position": "61",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1138,6 +1325,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Joel Gruben",
+            "alias": "",
+            "position": "62",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1156,6 +1346,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Matias Cabezas Montoya",
+            "alias": "",
+            "position": "63",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1174,6 +1367,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Emily Hancock",
+            "alias": "",
+            "position": "64",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1192,6 +1388,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Eran Fowler",
+            "alias": "",
+            "position": "65",
+            "rotated": false,
             "notes": "!tag Ameret\n!tag Oxidaat"
         },
         {
@@ -1210,6 +1409,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Marta Rodriguez",
+            "alias": "",
+            "position": "66",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1228,6 +1430,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Von Milano",
+            "alias": "",
+            "position": "67",
+            "rotated": false,
             "notes": "Derukoskai Story Spotlight"
         },
         {
@@ -1246,6 +1451,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Owlbarrel",
+            "alias": "",
+            "position": "68",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1264,6 +1472,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Selene Crezzini",
+            "alias": "",
+            "position": "69",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1282,6 +1493,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sara Contreras",
+            "alias": "",
+            "position": "70",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1300,6 +1514,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "SignificantCash8788",
+            "alias": "",
+            "position": "71",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1318,6 +1535,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Simon Urban",
+            "alias": "",
+            "position": "72",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1336,6 +1556,9 @@
             "set": "SPX",
             "loyalty": "3",
             "artist": "Max Osti",
+            "alias": "",
+            "position": "73",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -1354,6 +1577,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Emilie V F",
+            "alias": "",
+            "position": "74",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1372,6 +1598,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Krahenkonig Katerinich",
+            "alias": "",
+            "position": "75",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1390,6 +1619,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Diego Machuca",
+            "alias": "",
+            "position": "76",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1408,6 +1640,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Giovanni Maisto",
+            "alias": "",
+            "position": "77",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1426,6 +1661,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Octavio Cordova",
+            "alias": "",
+            "position": "78",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1444,6 +1682,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "AGiantSalamander",
+            "alias": "",
+            "position": "79",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1462,6 +1703,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Joel Gruben",
+            "alias": "",
+            "position": "80",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1480,6 +1724,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tobias Kwan",
+            "alias": "",
+            "position": "81",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1498,6 +1745,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tomeu Riera",
+            "alias": "",
+            "position": "82",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1516,6 +1766,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alena Kuzminykh",
+            "alias": "",
+            "position": "83",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1534,6 +1787,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Zelijka Dobras",
+            "alias": "",
+            "position": "84",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1552,6 +1808,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tuomas Korpi",
+            "alias": "",
+            "position": "85",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1570,6 +1829,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sam Keiser",
+            "alias": "",
+            "position": "86",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1588,6 +1850,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Travis Anderson",
+            "alias": "",
+            "position": "87",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1606,6 +1871,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tuomas Korpi",
+            "alias": "",
+            "position": "88",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1624,6 +1892,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Stijn Windig",
+            "alias": "",
+            "position": "89",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1642,6 +1913,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ryan Groskamp",
+            "alias": "",
+            "position": "90",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1660,6 +1934,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Veikka Somerma",
+            "alias": "",
+            "position": "91",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1678,7 +1955,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Loren Hontanilla",
-            "notes": ""
+            "alias": "",
+            "position": "92",
+            "rotated": false,
+            "notes": "!tag fixing-land"
         },
         {
             "card_name": "Boundless Jungle",
@@ -1696,6 +1976,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Guilia Frontoni",
+            "alias": "",
+            "position": "93",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1714,6 +1997,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Te Hu",
+            "alias": "",
+            "position": "94",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1732,7 +2018,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Caio Monteiro",
-            "notes": ""
+            "alias": "",
+            "position": "95",
+            "rotated": false,
+            "notes": "!tag sideboard"
         },
         {
             "card_name": "Brain Teaser",
@@ -1750,6 +2039,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Yun Huai Huang",
+            "alias": "",
+            "position": "96",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1768,6 +2060,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nolan Lu",
+            "alias": "",
+            "position": "97",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1786,6 +2081,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Rapha\u00eblle Ellehar Bieuville",
+            "alias": "",
+            "position": "98",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1804,6 +2102,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nicolas Russo",
+            "alias": "",
+            "position": "99",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1822,6 +2123,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Simonz Tothebone",
+            "alias": "",
+            "position": "100",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1840,6 +2144,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Gareth Sleightholme",
+            "alias": "",
+            "position": "101",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1858,6 +2165,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Vityso",
+            "alias": "",
+            "position": "102",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1876,6 +2186,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Andrea Butera",
+            "alias": "",
+            "position": "103",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1886,7 +2199,7 @@
             "number": 227,
             "color_identity": "RG",
             "cost": "{X}{RG}{RG}",
-            "rules_text": "This spell can't be countered\nTrample\nWard {3} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)[/i]\nThis creature enters with twice X +1/+1 counters on it.",
+            "rules_text": "This spell can't be countered.\nTrample\nWard {3} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)[/i]\nThis creature enters with twice X +1/+1 counters on it.",
             "flavor_text": "[i][/i]",
             "pt": "0/0",
             "special_text": "",
@@ -1894,6 +2207,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Andres Agostini",
+            "alias": "",
+            "position": "104",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1912,6 +2228,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Zq Kv0",
+            "alias": "",
+            "position": "105",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -1930,6 +2249,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nutchapol Thitinunthakorn",
+            "alias": "",
+            "position": "106",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1948,6 +2270,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Cali S Canvas",
+            "alias": "",
+            "position": "107",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -1966,7 +2291,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Jacopo Schiavo",
-            "notes": ""
+            "alias": "",
+            "position": "108",
+            "rotated": false,
+            "notes": "!tag aggro-threat"
         },
         {
             "card_name": "Relic Cataloguer",
@@ -1984,6 +2312,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "B I M A",
+            "alias": "",
+            "position": "109",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2002,6 +2333,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Kenny Vo",
+            "alias": "",
+            "position": "110",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2020,6 +2354,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Laura Rosmaninho",
+            "alias": "",
+            "position": "111",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2038,6 +2375,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Andrea Radeck",
+            "alias": "",
+            "position": "112",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2056,6 +2396,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tomi Vaisanen",
+            "alias": "",
+            "position": "113",
+            "rotated": false,
             "notes": "!tag Ameret"
         },
         {
@@ -2074,6 +2417,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Martin Roca",
+            "alias": "",
+            "position": "114",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2092,6 +2438,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Magdalena P\u0105gowska",
+            "alias": "",
+            "position": "115",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2110,6 +2459,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Joel Gruben",
+            "alias": "",
+            "position": "116",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2128,6 +2480,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Vincentgraphart",
+            "alias": "",
+            "position": "117",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2146,6 +2501,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Muhamad Faizal Fikri",
+            "alias": "",
+            "position": "118",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2164,6 +2522,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Lara Logvinenko",
+            "alias": "",
+            "position": "119",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2182,6 +2543,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Dorian Noel",
+            "alias": "",
+            "position": "120",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2200,6 +2564,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Carmen Torress",
+            "alias": "",
+            "position": "121",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2218,6 +2585,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Elliot Bouriot",
+            "alias": "",
+            "position": "122",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2236,6 +2606,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Emilio Adrias",
+            "alias": "",
+            "position": "123",
+            "rotated": false,
             "notes": "!tag Khasan"
         },
         {
@@ -2254,6 +2627,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Daniel Cotter",
+            "alias": "",
+            "position": "124",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2272,6 +2648,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Yaroslav Kurashov",
+            "alias": "",
+            "position": "125",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2290,6 +2669,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Iqnatius Budi",
+            "alias": "",
+            "position": "126",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2308,6 +2690,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Andy Timm",
+            "alias": "",
+            "position": "127",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2326,6 +2711,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Andrea Radeck",
+            "alias": "",
+            "position": "128",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2344,6 +2732,9 @@
             "set": "SPX",
             "loyalty": "3",
             "artist": "Michalivan",
+            "alias": "",
+            "position": "129",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -2362,6 +2753,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Radoartcraft",
+            "alias": "",
+            "position": "130",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2380,6 +2774,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Kurt Jakobi",
+            "alias": "",
+            "position": "131",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2398,6 +2795,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Helena Zheltova",
+            "alias": "",
+            "position": "132",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -2416,6 +2816,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Aina Theede",
+            "alias": "",
+            "position": "133",
+            "rotated": false,
             "notes": "Derukoskai Story Spotlight"
         },
         {
@@ -2434,6 +2837,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Bryan F Rosado",
+            "alias": "",
+            "position": "134",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2452,7 +2858,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Daneen Wilkerson",
-            "notes": ""
+            "alias": "",
+            "position": "135",
+            "rotated": false,
+            "notes": "!tag removal"
         },
         {
             "card_name": "Interpreter of Ruins",
@@ -2470,6 +2879,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tony Foti",
+            "alias": "",
+            "position": "136",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2488,6 +2900,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Bonifasko",
+            "alias": "",
+            "position": "137",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2506,6 +2921,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Darkayness n Belcros",
+            "alias": "",
+            "position": "138",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2524,6 +2942,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Bartek Fedyczak",
+            "alias": "",
+            "position": "139",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2542,6 +2963,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Rob Rey",
+            "alias": "",
+            "position": "140",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2560,6 +2984,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Yongming Yang",
+            "alias": "",
+            "position": "141",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2578,6 +3005,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nuno Gomes Vieira",
+            "alias": "",
+            "position": "142",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2596,6 +3026,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Erskine Designs",
+            "alias": "",
+            "position": "143",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2614,6 +3047,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Lynaiss",
+            "alias": "",
+            "position": "144",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2632,6 +3068,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Lucyan Javier Carreira",
+            "alias": "",
+            "position": "145",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2650,6 +3089,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Grant Griffin",
+            "alias": "",
+            "position": "146",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2668,6 +3110,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sandra Duchiewicz",
+            "alias": "",
+            "position": "147",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2678,7 +3123,7 @@
             "number": 22,
             "color_identity": "W",
             "cost": "{W}",
-            "rules_text": "This spell deals 3 damage to target attacking or blocking creature. Scry 1.",
+            "rules_text": "Papercut deals 3 damage to target attacking or blocking creature. Scry 1.",
             "flavor_text": "[i]\u201cSome secrets are so important, it's best that they protect themselves.\u201d\n\u2014Rising-Tide, Azoren Mediator[/i]",
             "pt": "",
             "special_text": "",
@@ -2686,6 +3131,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Aleksa Stajsic",
+            "alias": "",
+            "position": "148",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2704,6 +3152,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Leon Jaume",
+            "alias": "",
+            "position": "149",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2722,6 +3173,9 @@
             "set": "SPX",
             "loyalty": "3",
             "artist": "Payton Kustka",
+            "alias": "",
+            "position": "150",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -2740,6 +3194,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ren Tu",
+            "alias": "",
+            "position": "151",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2758,6 +3215,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alex Konstad",
+            "alias": "",
+            "position": "152",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2776,6 +3236,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Kevan Goy",
+            "alias": "",
+            "position": "153",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -2794,6 +3257,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Daniel Recasens",
+            "alias": "",
+            "position": "154",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2812,6 +3278,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Veronica O Neil",
+            "alias": "",
+            "position": "155",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2830,6 +3299,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Radoartcraft",
+            "alias": "",
+            "position": "156",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2848,6 +3320,9 @@
             "set": "SPX",
             "loyalty": "3",
             "artist": "Stacie Pitt",
+            "alias": "",
+            "position": "157",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -2866,6 +3341,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Glass Hex",
+            "alias": "",
+            "position": "158",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2884,6 +3362,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Richard Anderson",
+            "alias": "",
+            "position": "159",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -2902,6 +3383,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Gustavo Pelissari",
+            "alias": "",
+            "position": "160",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2912,7 +3396,7 @@
             "number": 29,
             "color_identity": "W",
             "cost": "{W}",
-            "rules_text": "When this creature enters, each player creates a tapped Thesis token. [i](It's an artifact with \u201c{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.\u201d)[/i]\nWhenever a player sacrifices an artifact, each of that player's opponents creates a 1/1colorless Scout artifact creature token.",
+            "rules_text": "When this creature enters, each player creates a tapped Thesis token. [i](It's an artifact with \u201c{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.\u201d)[/i]\nWhenever a player sacrifices an artifact, each of that player's opponents creates a 1/1 colorless Scout artifact creature token.",
             "flavor_text": "[i][/i]",
             "pt": "2/2",
             "special_text": "",
@@ -2920,6 +3404,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alex Konstad",
+            "alias": "",
+            "position": "161",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2938,6 +3425,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Bicki Pangetsu",
+            "alias": "",
+            "position": "162",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2956,6 +3446,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Erskine",
+            "alias": "",
+            "position": "163",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2974,6 +3467,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Atenebris",
+            "alias": "",
+            "position": "164",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -2992,6 +3488,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Zainal Danial",
+            "alias": "",
+            "position": "165",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3010,6 +3509,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Giovanni Maisto",
+            "alias": "",
+            "position": "166",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3028,6 +3530,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "merlettel",
+            "alias": "",
+            "position": "167",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3046,6 +3551,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Hao Zhicheng",
+            "alias": "",
+            "position": "168",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3064,6 +3572,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Nikos Gaitanopooulos",
+            "alias": "",
+            "position": "169",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3082,6 +3593,9 @@
             "set": "SPX",
             "loyalty": "3",
             "artist": "James Hayball",
+            "alias": "",
+            "position": "170",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3100,6 +3614,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Fe Mesquita",
+            "alias": "",
+            "position": "171",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3118,6 +3635,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Aske Rose",
+            "alias": "",
+            "position": "172",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3136,6 +3656,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Diego Machuca",
+            "alias": "",
+            "position": "173",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3154,6 +3677,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tshortik",
+            "alias": "",
+            "position": "174",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3172,6 +3698,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Javier Charro",
+            "alias": "",
+            "position": "175",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3190,7 +3719,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Denis Loebner",
-            "notes": ""
+            "alias": "",
+            "position": "176",
+            "rotated": false,
+            "notes": "!tag draw"
         },
         {
             "card_name": "Perspective Seeker",
@@ -3208,6 +3740,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ognjen Sporin",
+            "alias": "",
+            "position": "177",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3226,6 +3761,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Arthie Oliveira",
+            "alias": "",
+            "position": "178",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3244,6 +3782,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Emile Denis",
+            "alias": "",
+            "position": "179",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3262,7 +3803,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "LoranDeSore",
-            "notes": "!tag Khasan"
+            "alias": "",
+            "position": "180",
+            "rotated": false,
+            "notes": "!tag discard\n!tag Khasan"
         },
         {
             "card_name": "Emergent Pyromancy",
@@ -3280,6 +3824,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Cole Eastburn",
+            "alias": "",
+            "position": "181",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3298,6 +3845,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Debbie Ash",
+            "alias": "",
+            "position": "182",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3316,6 +3866,9 @@
             "set": "SPX",
             "loyalty": "5",
             "artist": "Ognjen Sporin",
+            "alias": "",
+            "position": "183",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3334,6 +3887,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Felix Ortiz",
+            "alias": "",
+            "position": "184",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3352,6 +3908,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Dian Huynh",
+            "alias": "",
+            "position": "185",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3370,7 +3929,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sanu Rodchareon",
-            "notes": ""
+            "alias": "",
+            "position": "186",
+            "rotated": false,
+            "notes": "!tag sweeper"
         },
         {
             "card_name": "Superego Imperator",
@@ -3388,7 +3950,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sax Irfan",
-            "notes": ""
+            "alias": "",
+            "position": "187",
+            "rotated": false,
+            "notes": "!tag topend-threat"
         },
         {
             "card_name": "Appeal to Emotion",
@@ -3406,6 +3971,9 @@
             "set": "SPX",
             "loyalty": "5",
             "artist": "Anthony Avon",
+            "alias": "",
+            "position": "188",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3424,6 +3992,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Louzelia Almeida",
+            "alias": "",
+            "position": "189",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3442,6 +4013,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Matsya Das",
+            "alias": "",
+            "position": "190",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3460,6 +4034,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Thomas Bourdon (aka Dentifreaks)",
+            "alias": "",
+            "position": "191",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3478,6 +4055,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Robert Schneider",
+            "alias": "",
+            "position": "192",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3496,7 +4076,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Izaak Rodriguez",
-            "notes": ""
+            "alias": "",
+            "position": "193",
+            "rotated": false,
+            "notes": "!tag card-engine"
         },
         {
             "card_name": "Appeal to Tradition",
@@ -3514,6 +4097,9 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Denis Loebner",
+            "alias": "",
+            "position": "194",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3532,6 +4118,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "GAlore Art Captura de Tela",
+            "alias": "",
+            "position": "195",
+            "rotated": false,
             "notes": "!tag Khasan"
         },
         {
@@ -3550,6 +4139,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Siluro11",
+            "alias": "",
+            "position": "196",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3568,6 +4160,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Gred",
+            "alias": "",
+            "position": "197",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3586,7 +4181,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Javier Charro",
-            "notes": "ftftft"
+            "alias": "",
+            "position": "198",
+            "rotated": false,
+            "notes": "!tag aggro-threat"
         },
         {
             "card_name": "Apophenia",
@@ -3604,6 +4202,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Thiago Frietas",
+            "alias": "",
+            "position": "199",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3622,6 +4223,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Yann Blomquist",
+            "alias": "",
+            "position": "200",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3640,6 +4244,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Hidari Sitato",
+            "alias": "",
+            "position": "201",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3658,7 +4265,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ivana Abbate",
-            "notes": "!tag Lyon"
+            "alias": "",
+            "position": "202",
+            "rotated": false,
+            "notes": "!tag counterspell\n!tag Lyon"
         },
         {
             "card_name": "Nervestriker",
@@ -3676,6 +4286,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Douzen88",
+            "alias": "",
+            "position": "203",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3694,6 +4307,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Tuttilium",
+            "alias": "",
+            "position": "204",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3712,6 +4328,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Lane Liebert",
+            "alias": "",
+            "position": "205",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3730,7 +4349,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Rares Paun",
-            "notes": ""
+            "alias": "",
+            "position": "206",
+            "rotated": false,
+            "notes": "!tag value-threat"
         },
         {
             "card_name": "Demon-Blade Iconoclast",
@@ -3748,6 +4370,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Galore Art",
+            "alias": "",
+            "position": "207",
+            "rotated": false,
             "notes": "ftftft"
         },
         {
@@ -3766,6 +4391,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Oliwia Kozolowska",
+            "alias": "",
+            "position": "208",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3784,6 +4412,9 @@
             "set": "SPX",
             "loyalty": "5",
             "artist": "Domink Mayer",
+            "alias": "",
+            "position": "209",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3802,6 +4433,9 @@
             "set": "SPX",
             "loyalty": "5",
             "artist": "Sylvain Aublin",
+            "alias": "",
+            "position": "210",
+            "rotated": true,
             "notes": ""
         },
         {
@@ -3812,7 +4446,7 @@
             "number": 80,
             "color_identity": "B",
             "cost": "{2}{B}{B}",
-            "rules_text": "Ward\u2014Discard a card.\nIf you would draw a card and you haven't sacrificed a Thesis token this turn, instead create a Thesis token.. [i](This includes by Thesis tokens. A Thesis token is an artifact with \u201c{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)[/i]",
+            "rules_text": "Ward\u2014Discard a card.\nIf you would draw a card and you haven't sacrificed a Thesis token this turn, instead create a Thesis token. [i](This includes by Thesis tokens. A Thesis token is an artifact with \u201c{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "6/6",
             "special_text": "",
@@ -3820,6 +4454,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Braulio Gregorio",
+            "alias": "",
+            "position": "211",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3838,6 +4475,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Igor Avdeev",
+            "alias": "",
+            "position": "212",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3856,6 +4496,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alexandra Malygina",
+            "alias": "",
+            "position": "213",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3874,7 +4517,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Max Roche",
-            "notes": ""
+            "alias": "",
+            "position": "214",
+            "rotated": false,
+            "notes": "!tag utility-land"
         },
         {
             "card_name": "Locus of Flux",
@@ -3892,6 +4538,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Kien Dong Manh",
+            "alias": "",
+            "position": "215",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3910,6 +4559,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Timi Honkanen",
+            "alias": "",
+            "position": "216",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3928,6 +4580,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "G Pawlick",
+            "alias": "",
+            "position": "217",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3946,6 +4601,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Pulvis",
+            "alias": "",
+            "position": "218",
+            "rotated": false,
             "notes": "!tag Khasan"
         },
         {
@@ -3964,6 +4622,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "David Simons",
+            "alias": "",
+            "position": "219",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -3982,6 +4643,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Octavio Cordova",
+            "alias": "",
+            "position": "220",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4000,6 +4664,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Vasco Mariano",
+            "alias": "",
+            "position": "221",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4018,6 +4685,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Charline Forns",
+            "alias": "",
+            "position": "222",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4036,6 +4706,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Shouqiang Lin",
+            "alias": "",
+            "position": "223",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4054,6 +4727,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Denis Loebner",
+            "alias": "",
+            "position": "224",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4072,7 +4748,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Pawel Kozera",
-            "notes": ""
+            "alias": "",
+            "position": "225",
+            "rotated": false,
+            "notes": "!tag wishlist"
         },
         {
             "card_name": "Curse of Stolen Knowledge",
@@ -4090,6 +4769,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Haniel Moreno",
+            "alias": "",
+            "position": "226",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4108,7 +4790,10 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Mateusz Pawlikowski",
-            "notes": ""
+            "alias": "",
+            "position": "227",
+            "rotated": false,
+            "notes": "!tag wishlist"
         },
         {
             "card_name": "Auric Infusion",
@@ -4126,6 +4811,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Serena Malyon",
+            "alias": "",
+            "position": "228",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4144,6 +4832,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ernst Eskelsen",
+            "alias": "",
+            "position": "229",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4162,6 +4853,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "LoranDeSore",
+            "alias": "",
+            "position": "230",
+            "rotated": false,
             "notes": "!tag Khasan"
         },
         {
@@ -4180,6 +4874,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Jarod Smith",
+            "alias": "",
+            "position": "231",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4198,6 +4895,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Flint Chen",
+            "alias": "",
+            "position": "232",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4216,6 +4916,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Connor Sheehan",
+            "alias": "",
+            "position": "233",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4234,6 +4937,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Oleg Kuzmin",
+            "alias": "",
+            "position": "234",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4252,6 +4958,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Gustavo Torqueto",
+            "alias": "",
+            "position": "235",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4270,6 +4979,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Mood Visuals Zenmax Media Inc.",
+            "alias": "",
+            "position": "236",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4288,6 +5000,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Octavio Cordova",
+            "alias": "",
+            "position": "237",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4306,6 +5021,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "wenny02",
+            "alias": "",
+            "position": "238",
             "card_name2": "Annual Report",
             "color2": "U",
             "type2": "Instant",
@@ -4316,6 +5033,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4334,6 +5054,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nikolay Moskvin",
+            "alias": "",
+            "position": "239",
             "card_name2": "Thoughtseize",
             "color2": "B",
             "type2": "Sorcery",
@@ -4344,6 +5066,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4362,6 +5087,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Oki Priyadi Rustana",
+            "alias": "",
+            "position": "240",
             "card_name2": "Handy Handicraft",
             "color2": "W",
             "type2": "Artifact",
@@ -4372,6 +5099,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": "RiddleSolver"
         },
         {
@@ -4390,6 +5120,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Beira",
+            "alias": "",
+            "position": "241",
             "card_name2": "Jostle",
             "color2": "U",
             "type2": "Sorcery",
@@ -4400,6 +5132,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4418,6 +5153,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Aleksa Drageljevic",
+            "alias": "",
+            "position": "242",
             "card_name2": "Lingering Necrosis",
             "color2": "B",
             "type2": "Enchantment \u2014 Aura",
@@ -4428,6 +5165,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4446,6 +5186,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Chauncy Felisz Baughdok",
+            "alias": "",
+            "position": "243",
             "card_name2": "Population Growth",
             "color2": "W",
             "type2": "Sorcery",
@@ -4456,6 +5198,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4474,6 +5219,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Timothy Lock",
+            "alias": "",
+            "position": "244",
             "card_name2": "Sphinxlike Grace",
             "color2": "W",
             "type2": "Instant",
@@ -4484,6 +5231,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4502,6 +5252,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "India Crews Entertainment",
+            "alias": "",
+            "position": "245",
             "card_name2": "Wild Growth",
             "color2": "G",
             "type2": "Enchantment \u2014 Aura",
@@ -4512,6 +5264,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4530,6 +5285,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Mike Pape",
+            "alias": "",
+            "position": "246",
             "card_name2": "Flare for Flair",
             "color2": "R",
             "type2": "Sorcery",
@@ -4540,6 +5297,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4558,6 +5318,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Shuo Zhang",
+            "alias": "",
+            "position": "247",
             "card_name2": "Skulltap",
             "color2": "B",
             "type2": "Sorcery",
@@ -4568,6 +5330,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4586,6 +5351,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alex Mcardell",
+            "alias": "",
+            "position": "248",
             "card_name2": "Crunch Time",
             "color2": "R",
             "type2": "Sorcery",
@@ -4596,6 +5363,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4614,6 +5384,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Anna Lopina",
+            "alias": "",
+            "position": "249",
             "card_name2": "Keen Sense",
             "color2": "G",
             "type2": "Enchantment \u2014 Aura",
@@ -4624,6 +5396,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4642,6 +5417,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Erion Makuo",
+            "alias": "",
+            "position": "250",
             "card_name2": "Manalith",
             "color2": "",
             "type2": "Artifact",
@@ -4652,6 +5429,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4670,6 +5450,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Octavio Cordova",
+            "alias": "",
+            "position": "251",
             "card_name2": "Stasis Bubble",
             "color2": "WU",
             "type2": "Sorcery",
@@ -4680,6 +5462,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4698,6 +5483,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "V Wei",
+            "alias": "",
+            "position": "252",
             "card_name2": "Fetch Scrolls",
             "color2": "UB",
             "type2": "Instant",
@@ -4708,6 +5495,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4726,6 +5516,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Francesco Biagini Elric",
+            "alias": "",
+            "position": "253",
             "card_name2": "Embrace Agony",
             "color2": "BR",
             "type2": "Sorcery",
@@ -4736,6 +5528,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4754,6 +5549,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Lucas Schettini",
+            "alias": "",
+            "position": "254",
             "card_name2": "Digsite Surplus",
             "color2": "RG",
             "type2": "Sorcery",
@@ -4764,6 +5561,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4782,6 +5582,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Isabelle Sierra",
+            "alias": "",
+            "position": "255",
             "card_name2": "Last Chance to See",
             "color2": "WG",
             "type2": "Sorcery",
@@ -4792,6 +5594,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4810,6 +5615,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "merlettel",
+            "alias": "",
+            "position": "256",
             "card_name2": "Sense and Sensibility",
             "color2": "WB",
             "type2": "Sorcery",
@@ -4820,6 +5627,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4838,6 +5648,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Raphael Pinna",
+            "alias": "",
+            "position": "257",
             "card_name2": "Join the Scitoran",
             "color2": "UR",
             "type2": "Instant",
@@ -4848,6 +5660,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4866,6 +5681,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Laura Galiano",
+            "alias": "",
+            "position": "258",
             "card_name2": "Primordial Might",
             "color2": "BG",
             "type2": "Enchantment \u2014 Aura",
@@ -4876,6 +5693,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4894,6 +5714,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Elizabeth Peiro",
+            "alias": "",
+            "position": "259",
             "card_name2": "Bonesplitter",
             "color2": "",
             "type2": "Artifact \u2014 Equipment",
@@ -4904,6 +5726,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4922,6 +5747,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Fanny Sene",
+            "alias": "",
+            "position": "260",
             "card_name2": "Thaumcraft",
             "color2": "UG",
             "type2": "Instant",
@@ -4932,6 +5759,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4942,7 +5772,7 @@
             "number": 276,
             "color_identity": "G",
             "cost": "{1}{G}",
-            "rules_text": "",
+            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]\nI \u2014 Create a 1/1 white Advisor creature token.\nII \u2014 You gain 2 life.\nIII \u2014 Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.\nIV \u2014 Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]\nI \u2014 Create a 1/1 white Advisor creature token.\nII \u2014 You gain 2 life.\nIII \u2014 Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.\nIV \u2014 Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped.",
@@ -4950,6 +5780,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Octavio Cordova",
+            "alias": "",
+            "position": "261",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -4964,29 +5797,26 @@
             "flavor_text": "[i][/i]",
             "pt": "4/6",
             "special_text": "",
-            "shape": "normal",
+            "shape": "transform double faced",
             "set": "SPX",
             "loyalty": "",
             "artist": "Daniel Kong",
-            "notes": ""
-        },
-        {
-            "card_name": "Wistful Sphinx",
-            "color": "WU",
-            "rarity": "special",
-            "type": "Creature \u2014 Sphinx",
-            "number": 277,
-            "color_identity": "WU",
-            "cost": "{1}{W}{U}",
-            "rules_text": "Flying, first strike\nDiscard a card: Counter target spell that targets this creature if it has the same mana value as the discarded card.",
-            "flavor_text": "[i]\u201cHow can we be sure we are doing the right thing? There must be a definite answer.\u201d[/i]",
-            "pt": "3/3",
-            "special_text": "",
-            "shape": "normal",
-            "set": "SPX",
-            "loyalty": "",
-            "artist": "Pauline Rivi\u00e8re",
-            "notes": ""
+            "alias": "",
+            "position": "262",
+            "card_name2": "Wistful Sphinx",
+            "color2": "WU",
+            "type2": "Creature \u2014 Sphinx",
+            "cost2": "{1}{W}{U}",
+            "rules_text2": "Flying, first strike\nDiscard a card: Counter target spell that targets this creature if it has the same mana value as the discarded card.",
+            "flavor_text2": "[i]\u201cHow can we be sure we are doing the right thing? There must be a definite answer.\u201d[/i]",
+            "pt2": "3/3",
+            "special_text2": "",
+            "loyalty2": "",
+            "artist2": "Pauline Rivi\u00e8re",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
+            "notes": "\n"
         },
         {
             "card_name": "Worldshaper Apprentice",
@@ -5004,6 +5834,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Heraldo Ortega",
+            "alias": "",
+            "position": "264",
             "card_name2": "Prismatic Lens",
             "color2": "",
             "type2": "Artifact",
@@ -5014,6 +5846,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5032,6 +5867,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "lee989y",
+            "alias": "",
+            "position": "265",
             "card_name2": "Ancient Majesty",
             "color2": "BG",
             "type2": "Enchantment \u2014 Aura",
@@ -5042,6 +5879,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5060,6 +5900,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Wisnu Tan Shumon",
+            "alias": "",
+            "position": "266",
             "card_name2": "Disrupt Dissent",
             "color2": "UG",
             "type2": "Instant",
@@ -5070,7 +5912,10 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
-            "notes": ""
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
+            "notes": "!tag interactive-threat"
         },
         {
             "card_name": "Soulbound Transcriber",
@@ -5088,6 +5933,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Valentin Gloaguen and Chris Kintner",
+            "alias": "",
+            "position": "267",
             "card_name2": "Proofreader",
             "color2": "B",
             "type2": "Sorcery",
@@ -5098,6 +5945,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5116,6 +5966,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alexandr Elichev",
+            "alias": "",
+            "position": "268",
             "card_name2": "Lotus Bud",
             "color2": "",
             "type2": "Artifact",
@@ -5126,6 +5978,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5144,6 +5999,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Lorenzo Tomaselli",
+            "alias": "",
+            "position": "269",
             "card_name2": "Promised Youth",
             "color2": "B",
             "type2": "Enchantment \u2014 Aura",
@@ -5154,6 +6011,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5172,6 +6032,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Alex Konstad",
+            "alias": "",
+            "position": "270",
             "card_name2": "Recycle Goop",
             "color2": "G",
             "type2": "Sorcery",
@@ -5182,6 +6044,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5200,6 +6065,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "David Rapoza",
+            "alias": "",
+            "position": "271",
             "card_name2": "Banishing Light",
             "color2": "W",
             "type2": "Enchantment",
@@ -5210,6 +6077,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5228,6 +6098,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Marcel Mercado",
+            "alias": "",
+            "position": "272",
             "card_name2": "Citation Needed",
             "color2": "G",
             "type2": "Instant",
@@ -5238,6 +6110,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5256,6 +6131,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Matheus Graef",
+            "alias": "",
+            "position": "273",
             "card_name2": "Geoskitter Hive",
             "color2": "G",
             "type2": "Enchantment \u2014 Aura",
@@ -5266,6 +6143,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5284,6 +6164,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ekaterina Kazartseva",
+            "alias": "",
+            "position": "274",
             "card_name2": "Anthing is Pawsible",
             "color2": "R",
             "type2": "Instant",
@@ -5294,6 +6176,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5312,6 +6197,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Julia the Dragon Cat",
+            "alias": "",
+            "position": "275",
             "card_name2": "Collapsing Charges",
             "color2": "",
             "type2": "Artifact",
@@ -5322,6 +6209,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5340,6 +6230,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Thetaterart",
+            "alias": "",
+            "position": "276",
             "card_name2": "Ghostly Flicker",
             "color2": "U",
             "type2": "Instant",
@@ -5350,6 +6242,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5368,6 +6263,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Epicron Art",
+            "alias": "",
+            "position": "277",
             "card_name2": "Learn from the Past",
             "color2": "U",
             "type2": "Instant",
@@ -5378,6 +6275,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5396,6 +6296,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Hidari Sitato",
+            "alias": "",
+            "position": "278",
             "card_name2": "Traumatize",
             "color2": "U",
             "type2": "Sorcery",
@@ -5406,6 +6308,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5424,6 +6329,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Hazem Ameen",
+            "alias": "",
+            "position": "279",
             "card_name2": "Force of Fervor",
             "color2": "R",
             "type2": "Sorcery",
@@ -5434,7 +6341,10 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
-            "notes": ""
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
+            "notes": "!tag interactive-threat"
         },
         {
             "card_name": "Arbiter of Instinct",
@@ -5452,6 +6362,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Hazem Ameen",
+            "alias": "",
+            "position": "280",
             "card_name2": "Force of Destiny",
             "color2": "G",
             "type2": "Instant",
@@ -5462,7 +6374,10 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
-            "notes": ""
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
+            "notes": "!tag cheatout-threat"
         },
         {
             "card_name": "Needle Basin Drifter",
@@ -5480,6 +6395,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Joel Gruben",
+            "alias": "",
+            "position": "281",
             "card_name2": "Verdant Expanse",
             "color2": "G",
             "type2": "Enchantment",
@@ -5490,6 +6407,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5508,6 +6428,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Anna Chiara Finelli",
+            "alias": "",
+            "position": "282",
             "card_name2": "Trespasser's Curse",
             "color2": "B",
             "type2": "Enchantment \u2014 Aura Curse",
@@ -5518,6 +6440,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": "!tag Oxidaat"
         },
         {
@@ -5536,16 +6461,21 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Hazem Ameen",
+            "alias": "",
+            "position": "283",
             "card_name2": "Force of Justice",
             "color2": "W",
             "type2": "Sorcery",
             "cost2": "{3}{W}",
-            "rules_text2": "You may exile a white card from your hand rather than pay this spell's mana cost.\nReturn all permanent cards in your graveyard that were put there from the battlefield this turn.",
+            "rules_text2": "You may exile a white card from your hand rather than pay this spell's mana cost.\nReturn all permanent cards in your graveyard that were put there from the battlefield this turn to the battlefield.",
             "flavor_text2": "[i][/i]",
             "pt2": "",
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5564,6 +6494,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Hazem Ameen",
+            "alias": "",
+            "position": "284",
             "card_name2": "Force of Truth",
             "color2": "U",
             "type2": "Instant",
@@ -5574,7 +6506,10 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
-            "notes": ""
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
+            "notes": "!tag wishlist"
         },
         {
             "card_name": "Arbiter of Agency",
@@ -5592,6 +6527,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Hazem Ameen",
+            "alias": "",
+            "position": "285",
             "card_name2": "Force of Desire",
             "color2": "B",
             "type2": "Sorcery",
@@ -5602,6 +6539,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5620,6 +6560,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Zazrichor",
+            "alias": "",
+            "position": "286",
             "card_name2": "Forbidden Cure",
             "color2": "G",
             "type2": "Instant",
@@ -5630,6 +6572,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": "!tag Khasan"
         },
         {
@@ -5648,6 +6593,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Domenico Cava",
+            "alias": "",
+            "position": "287",
             "card_name2": "Caress of Phyrexia",
             "color2": "B",
             "type2": "Sorcery",
@@ -5658,6 +6605,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5676,6 +6626,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Holly Lucero",
+            "alias": "",
+            "position": "288",
             "card_name2": "Nature's Chant",
             "color2": "WG",
             "type2": "Instant",
@@ -5686,6 +6638,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5704,6 +6659,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Oksana Kerro",
+            "alias": "",
+            "position": "289",
             "card_name2": "Judge My Vow",
             "color2": "WB",
             "type2": "Sorcery",
@@ -5714,6 +6671,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5732,6 +6692,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Kallielef",
+            "alias": "",
+            "position": "290",
             "card_name2": "Venom Heart",
             "color2": "BG",
             "type2": "Sorcery",
@@ -5742,6 +6704,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": "!tag Khasan"
         },
         {
@@ -5760,6 +6725,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Corn Studio",
+            "alias": "",
+            "position": "291",
             "card_name2": "Time Walk",
             "color2": "U",
             "type2": "Sorcery",
@@ -5770,6 +6737,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5788,6 +6758,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "M Rifqi Fauzan",
+            "alias": "",
+            "position": "292",
             "card_name2": "Superegotism",
             "color2": "U",
             "type2": "Instant",
@@ -5798,6 +6770,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5816,6 +6791,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ernst Eskelsen",
+            "alias": "",
+            "position": "293",
             "card_name2": "Lightning Bolt",
             "color2": "R",
             "type2": "Instant",
@@ -5826,6 +6803,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5844,6 +6824,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Volta Volta Mor",
+            "alias": "",
+            "position": "294",
             "card_name2": "Gamble",
             "color2": "R",
             "type2": "Sorcery",
@@ -5854,6 +6836,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5872,6 +6857,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Deltakosh",
+            "alias": "",
+            "position": "295",
             "card_name2": "Learn in His Name",
             "color2": "",
             "type2": "Sorcery",
@@ -5882,6 +6869,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5900,6 +6890,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Qifeng Lin",
+            "alias": "",
+            "position": "296",
             "card_name2": "Flicker",
             "color2": "W",
             "type2": "Sorcery",
@@ -5910,6 +6902,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5928,6 +6923,8 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Soffa Soffa",
+            "alias": "",
+            "position": "297",
             "card_name2": "Slaughter the Strong",
             "color2": "W",
             "type2": "Sorcery",
@@ -5938,6 +6935,9 @@
             "special_text2": "",
             "loyalty2": "",
             "artist2": "",
+            "alias2": "",
+            "rules_text3": "",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -5948,7 +6948,7 @@
             "number": 213,
             "color_identity": "WR",
             "cost": "{5}{R}{W}",
-            "rules_text": "",
+            "rules_text": "This spell costs {1} less to cast for each card type among cards in your graveyard.\n[+1]: Discard a card, then draw a card. If you discarded a nonland card this way, you may have Ameret become a 3/3 Angel creature with flying, lifelink, indestructible, and haste until end of turn.\n[-2]: Ameret deals 3 damage to any target. You gain 3 life.\n[-9]: Create thirty three 1/1 white Cleric creature tokens.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "This spell costs {1} less to cast for each card type among cards in your graveyard.\n[+1]: Discard a card, then draw a card. If you discarded a nonland card this way, you may have Ameret become a 3/3 Angel creature with flying, lifelink, indestructible, and haste until end of turn.\n[-2]: Ameret deals 3 damage to any target. You gain 3 life.\n[-9]: Create thirty three 1/1 white Cleric creature tokens.",
@@ -5956,7 +6956,10 @@
             "set": "SPX",
             "loyalty": "4",
             "artist": "Leehoyin17Lee",
-            "notes": "!tag Ameret\n!tag Alkabah"
+            "alias": "",
+            "position": "298",
+            "rotated": false,
+            "notes": "!tag wishlist\n!tag Ameret\n!tag Alkabah"
         },
         {
             "card_name": "Force of Savagery",
@@ -5974,6 +6977,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Joel Gruben",
+            "alias": "",
+            "position": "299",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -5992,6 +6998,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Irvan Pradivta",
+            "alias": "",
+            "position": "300",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6010,6 +7019,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Albert Urmanov",
+            "alias": "",
+            "position": "301",
+            "rotated": false,
             "notes": "!Token\n!tag Khasan"
         },
         {
@@ -6028,6 +7040,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Granks",
+            "alias": "",
+            "position": "302",
+            "rotated": false,
             "notes": "!Token\n!tag Khasan"
         },
         {
@@ -6046,6 +7061,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Aliya Chen",
+            "alias": "",
+            "position": "303",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6064,6 +7082,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Jorge Jacinto",
+            "alias": "",
+            "position": "304",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6082,6 +7103,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Daniela Ivanova",
+            "alias": "",
+            "position": "305",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6100,6 +7124,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Darya Bler",
+            "alias": "",
+            "position": "306",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6118,6 +7145,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ahmed Maihope",
+            "alias": "",
+            "position": "307",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6136,6 +7166,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Diana Martinez",
+            "alias": "",
+            "position": "308",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6154,6 +7187,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nickolay Timofeev",
+            "alias": "",
+            "position": "309",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6172,6 +7208,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Daniel M",
+            "alias": "",
+            "position": "310",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6190,6 +7229,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Orson Captainsass",
+            "alias": "",
+            "position": "311",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6208,6 +7250,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Katerina Ladon",
+            "alias": "",
+            "position": "312",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6226,6 +7271,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ian Cortes",
+            "alias": "",
+            "position": "313",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6244,6 +7292,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Andrea Butera",
+            "alias": "",
+            "position": "314",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6262,6 +7313,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Joel Gruben",
+            "alias": "",
+            "position": "315",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6280,6 +7334,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Humble Squid Creatives",
+            "alias": "",
+            "position": "316",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6298,6 +7355,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Nick Greenwood",
+            "alias": "",
+            "position": "317",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6316,6 +7376,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Jenny Hawkyard",
+            "alias": "",
+            "position": "318",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6334,6 +7397,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Calder Moore",
+            "alias": "",
+            "position": "319",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6352,6 +7418,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Sabina Daldovo",
+            "alias": "",
+            "position": "320",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6370,6 +7439,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Zakhele Art",
+            "alias": "",
+            "position": "321",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6388,6 +7460,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Joel Gruben",
+            "alias": "",
+            "position": "322",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6398,7 +7473,7 @@
             "number": 292,
             "color_identity": "BG",
             "cost": "{2}{B}{G}",
-            "rules_text": "",
+            "rules_text": "[0]: Each opponent discards a card. If a land card was discarded this way, draw a card.\n[-3]: Target nonland permanent gains indestructible until end of turn if you control it. Otherwise, destroy it.\n[-8]: Look at the top half of your library, rounded up. You may cast two cards from among them by paying 1 life rather than their mana costs, then shuffle.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "[0]: Each opponent discards a card. If a land card was discarded this way, draw a card.\n[-3]: Target nonland permanent gains indestructible until end of turn if you control it. Otherwise, destroy it.\n[-8]: Look at the top half of your library, rounded up. You may cast two cards from among them by paying 1 life rather than their mana costs, then shuffle.",
@@ -6406,6 +7481,9 @@
             "set": "SPX",
             "loyalty": "6",
             "artist": "Eamonn McCormick",
+            "alias": "",
+            "position": "323",
+            "rotated": false,
             "notes": "!tag Vagabond\n!tag Derukoskai"
         },
         {
@@ -6424,6 +7502,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Eszter So\u00f3s",
+            "alias": "",
+            "position": "324",
+            "rotated": false,
             "notes": "!Token"
         },
         {
@@ -6434,7 +7515,7 @@
             "number": 57,
             "color_identity": "WUR",
             "cost": "{3}{U}{U}",
-            "rules_text": "",
+            "rules_text": "When you cast your first prepared spell during each of your turns, you may activate one of Lyon's loyalty abilities. [i](You still pay its costs.)[/i]\n[+2]: Add {U}{R}{W}. Spend this mana only to cast prepared spells.\n[-3]: Create a 3/3 blue Elemental creature token. At the beginning of the next upkeep, draw a card.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "When you cast your first prepared spell during each of your turns, you may activate one of Lyon's loyalty abilities. [i](You still pay its costs.)[/i]\n[+2]: Add {U}{R}{W}. Spend this mana only to cast prepared spells.\n[-3]: Create a 3/3 blue Elemental creature token. At the beginning of the next upkeep, draw a card.",
@@ -6442,6 +7523,9 @@
             "set": "SPX",
             "loyalty": "5",
             "artist": "Yorsy Hernandez",
+            "alias": "",
+            "position": "325",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -6460,6 +7544,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Aldo Dominguez",
+            "alias": "",
+            "position": "326",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -6478,6 +7565,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Ekaterina Tambovtseva",
+            "alias": "",
+            "position": "327",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -6496,6 +7586,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Erin Lin",
+            "alias": "",
+            "position": "328",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -6514,6 +7607,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Lazare Viennot",
+            "alias": "",
+            "position": "329",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -6532,6 +7628,9 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Willian Murai",
+            "alias": "",
+            "position": "330",
+            "rotated": false,
             "notes": ""
         },
         {
@@ -6550,8 +7649,11 @@
             "set": "SPX",
             "loyalty": "",
             "artist": "Emily Hancock",
+            "alias": "",
+            "position": "331",
+            "rotated": false,
             "notes": ""
         }
     ],
-    "version": 6
+    "version": 7
 }
