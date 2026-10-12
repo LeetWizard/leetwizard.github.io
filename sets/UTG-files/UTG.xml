@@ -1,0 +1,566 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>UTG</name>
+			<longname>Uma Miscellaneous Crap Collection</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-10-12</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Agnes Digital</name>
+			<text>Fangirling (Your creatures and artifacts can help you cast this spell. Each one you tap while casting this pays for {1} or one mana of that permanent&apos;s color.)
+Everyone&apos;s My Oshi — Whenever Agnes Digital attacks, untap all other nonland permanents you control.</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/0.jpg" num="10">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Monger</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lovely Jiangshi Agnes Digital</name>
+			<text>When Agnes Digital enters, choose a legendary creature card name.
+{T}: Add {C}.
+{T}: Add {C}{C}. Spend this mana only to cast spells with the chosen name.</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/1.jpg" num="14">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Vampire</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Agnes Digital</name>
+			<text>Convoke, improvise (Your creatures and artifacts can help you cast this spell. Each one you tap while casting this pays for {1} or, if it&apos;s a creature, one mana of its color.)
+Whenever this creature attacks, untap all other nonland permanents you control.</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/2.jpg" num="11">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rice Shower, the Assassin</name>
+			<text>Flash
+Dashing Hopes — When Rice Shower enters, counter target creature spell. Each player loses 3 life.</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/3.jpg" num="25">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>1UUB</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Meisho Doto</name>
+			<text>Whenever Meisho Doto attacks, if she isn&apos;t monstrous, put a stun counter on her. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+{2}{G}{G}{G}: Monstrosity 3. (If this creature isn&apos;t monstrous, put three +1/+1 counters on it and it becomes monstrous.)</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/4.jpg" num="15">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Oguri Cap</name>
+			<text>Trample
+At the beginning of your upkeep, if your life total is greater than your starting life total, put two +1/+1 counters on Oguri Cap. Otherwise, create a Food token. Sacrifice that token at the beginning of the next end step.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/5.jpg" num="30">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>3G/W</manacost>
+				<cmc>4</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Marvelous Sunday</name>
+			<text>Marvelous! — When Marvelous Sunday enters, each player discards a card, then conjures a card named Everywhere into their hand. (It&apos;s a land with each basic land type.)</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/6.jpg" num="23">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Mystic</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gold Ship, Red Strife</name>
+			<text>At the beginning of your end step, if Gold Ship, Red Strife is untapped, he deals 2 damage to you.
+When you lose life during your turn, put a +1/+1 counter on Gold Ship. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/7.jpg" num="20">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse</type>
+				<maintype>Creature</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gold Ship, Red Strife</name>
+			<text>At the beginning of your end step, if Gold Ship, Red Strife is untapped, she deals 2 damage to you.
+When you lose life during your turn, put a +1/+1 counter on Gold Ship. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/8.jpg" num="21">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gold Ship, Red Strife</name>
+			<text>At the beginning of your end step, if Gold Ship, Red Strife is untapped, she deals 2 damage to you.
+When you lose life during your turn, put a +1/+1 counter on Gold Ship. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/9.jpg" num="22">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Air Shakur</name>
+			<text>Recalculate Data — When Air Shakur enters, you may discard a card. If you do, search your library for a card with mana value 7 or greater, reveal it, put it into your hand, then shuffle.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/10.jpg" num="5">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Haru Urara, Bestest Prize</name>
+			<text>Haru Urara enters tapped.
+Unbroken Losing Streak — You may cast Haru Urara from your graveyard as long as a creature you controlled died while attacking this turn.</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/11.jpg" num="9">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse</type>
+				<maintype>Creature</maintype>
+				<manacost>1RR</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Marvelous Sunday</name>
+			<text>When Marvelous Sunday enters, each player discards a card, then conjures a card named Everywhere into their hand. (It&apos;s a land with each basic land type.)</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/12.jpg" num="24">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse</type>
+				<maintype>Creature</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Calstone Light O</name>
+			<text>Vigilance
+Players can&apos;t take extra turns.</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/13.jpg" num="28">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/UW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>T.M. Opera O</name>
+			<text>The Most Powerful, Beautiful, Glorious Ray of Light in the World! — Creature spells your opponents cast with mana value less than T.M. Opera O&apos;s power cost {2} more to cast.
+Unchallenged Overlord — Whenever a creature enters under an opponent&apos;s control, put a +1/+1 counter on T.M. Opera O.</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/14.jpg" num="3">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Daiwa Scarlet</name>
+			<text>Whenever Daiwa Scarlet attacks, if you control no other legendary creatures, she can&apos;t be blocked this turn. Otherwise, target creature gains menace until end of turn.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/15.jpg" num="29">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vodka</name>
+			<text>Inspiration (Behold four legends: You become inspired for the rest of the game.)
+Whenever another creature enters under your control, Vodka gets +1/+1 until end of turn. If you&apos;re inspired, that creature gains haste until end of turn.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/16.jpg" num="31">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Pilot</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aston Machan</name>
+			<text>At the beginning of combat on each of your turns, put a +1/+1 on a creature with the greatest power among creatures you control.
+When Aston Machan dies, if she was a creature, return her to the battlefield under her owner&apos;s control. She&apos;s an enchantment. (She&apos;s no longer able to race.)</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/17.jpg" num="1">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nishino Flower</name>
+			<text>(Ponies are Horses.)
+Legendary spells you cast cost {1} less to cast.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/18.jpg" num="16">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Pony Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nishino Flower</name>
+			<text>Legendary spells you cast cost {1} less to cast.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/19.jpg" num="17">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fuji Kiseki</name>
+			<text>When Fuji Kiseki enters, choose one —
+• Darling — Put two +1/+1 counters on another target creature you control.
+• Pony — Create a Cursed Role token attached to target creature you don&apos;t control. (If you control another Role on it, put that one into the graveyard. Enchanted creature has base power and toughness 1/1.)</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/20.jpg" num="2">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rulership</name>
+			<text>When Rulership enters, target opponent discards a card. If they discard a nonland card this way, they gain 3 life.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/21.jpg" num="8">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Gamer</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>El Condor Pasa</name>
+			<text>When El Condor Pasa enters, create Mambo, a legendary 1/1 white Bird creature token with flying.
+Whenever you attack, bolster 1. (Choose a creature with the least toughness among creatures you control and put a +1/+1 counter on it.)</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/22.jpg" num="19">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Warrior Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>RW</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Manhattan Cafe</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+Soulshift 3 (When this creature dies, you may return target Spirit card with mana value 3 or less from your graveyard to your hand.)
+Horseshift 3</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/23.jpg" num="6">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nice Nature</name>
+			<text>When Nice Nature enters, create two 1/1 white Human creature tokens.
+Nice Nature can&apos;t attack or block unless you control two or fewer creatures.</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/24.jpg" num="7">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nice Nature, Run and Win</name>
+			<text>Enlist (As this creature attacks, you may tap a nonattacking creature you control without summoning sickness. When you do, add its power to this creature&apos;s until end of turn.)
+Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/25.jpg" num="4">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Performer</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Haru Urara</name>
+			<text></text>
+			<set rarity="common" picurl="https://leetwizard.github.io/sets/UTG-files/img/26.jpg" num="12">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ash Blossom and Joyous Spring</name>
+			<text>{G}{U}, Discard Haru Urara: Choose one —
+• The next time a spell or ability of a nonland permanent causes a player to search their library this turn, that player shuffles instead.
+• Until end of turn, players can&apos;t mill cards.
+• Until end of turn, if a creature would enter from a library, its owner shuffles it into their library instead.</text>
+			<set rarity="rare" picurl="https://leetwizard.github.io/sets/UTG-files/img/27.jpg" num="27">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/U</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Verdant Night</name>
+			<text>Manifest horse. (Put the top card of your library face down as a 2/2 Horse creature with a horsemanship counter on it. It can&apos;t be blocked except by creatures with horsemanship. Turn it face up any time for its mana cost if it&apos;s a creature card.)</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/28.jpg" num="26">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>BG</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hishi Akebono</name>
+			<text>When Hishi Akebono enters, you gain 7 life and create a Nishino Flower token. (She&apos;s a {G} legendary Pony Athlete creature with &quot;Legendary spells you cast cost {1} less to cast&quot; and power and toughness 1/2.)</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/29.jpg" num="13">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>5GG</manacost>
+				<cmc>7</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Super Creek</name>
+			<text>Trample, ward {2}
+Super Creek has undying as long as it&apos;s your turn. (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner&apos;s control with a +1/+1 counter on it.)</text>
+			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/UTG-files/img/30.jpg" num="18">UTG</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horse Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

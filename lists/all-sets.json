@@ -9,6 +9,11 @@
             "set_code": "SPX",
             "set_name": "Splendor of Excelsior",
             "formats": ""
+        },
+        {
+            "set_code": "UTG",
+            "set_name": "Uma Miscellaneous Crap Collection",
+            "formats": ""
         }
     ]
 }
