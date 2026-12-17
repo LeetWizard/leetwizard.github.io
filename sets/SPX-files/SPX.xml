@@ -5,7 +5,7 @@
 			<name>SPX</name>
 			<longname>Splendor of Excelsior</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-10-12</releasedate>
+			<releasedate>2026-12-16</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -1032,18 +1032,18 @@ If you would gain life, you instead gain 1 life that many times.
 				<side>front</side>
 				<type>Riddle Creature — Elemental</type>
 				<maintype>Creature</maintype>
-				<manacost>WB</manacost>
-				<cmc>2</cmc>
+				<manacost>1WB</manacost>
+				<cmc>3</cmc>
 				<colors>WB</colors>
 				<coloridentity>WB</coloridentity>
-				<pt>3/2</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Masks on Blank Canvas</name>
 			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
-Boast — {T}: Create a 3/3 blue Elemental creature token. Draw a card. (Activate only if this creature attacked this turn and only once each turn.)</text>
+Boast — {T}: Draw a card. (Activate only if this creature attacked this turn and only once each turn.)</text>
 			<set rarity="special" picurl="https://leetwizard.github.io/sets/SPX-files/img/58.jpg" num="278">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -1115,7 +1115,7 @@ Whenever this creature attacks or blocks, it gets -X/+X until end of turn, where
 		<card>
 			<name>Right Moment Never Comes</name>
 			<text>Choose one — 
-• Counter target spell. This spell deals 3 damage to that spell&apos;s controller.
+• Counter target spell. Right Moment Never Comes deals 3 damage to that spell&apos;s controller.
 • Draw two cards, then discard a card.</text>
 			<set rarity="special" picurl="https://leetwizard.github.io/sets/SPX-files/img/62.jpg" num="289">SPX</set>
 			<prop>
@@ -1419,7 +1419,7 @@ Whenever this creature attacks, create a 1/1 white Advisor creature token. If th
 		<card>
 			<name>Choices Splitting Timelines</name>
 			<text>Flash
-Whenever you cast this spell, counter it. When you do, counter up to one target spell.
+When you cast this spell, counter it. When you do, counter up to one target spell.
 Flying
 When this creature enters, if you cast it, return target permanent card from your graveyard to your hand.</text>
 			<set rarity="special" picurl="https://leetwizard.github.io/sets/SPX-files/img/79.jpg" num="295">SPX</set>
@@ -1786,7 +1786,7 @@ When this creature enters, exile up to one target nonland, non-Advisor permanent
 		</card>
 		<card>
 			<name>Intrusive Insight</name>
-			<text>Create a tapped Thesis token. If this spell was a miracle, create two of those tokens instead. (Theses are artifacts with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)
+			<text>Create a Thesis token. If this spell was a miracle, create two of those tokens instead. (Theses are artifacts with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)
 Miracle {1}{UB}{UB} (You may cast this card for its miracle cost when you draw it if it&apos;s the first card you drew this turn.)</text>
 			<set rarity="uncommon" picurl="https://leetwizard.github.io/sets/SPX-files/img/102.jpg" num="224">SPX</set>
 			<prop>
@@ -3991,8 +3991,8 @@ Activated abilities of tokens you control cost &quot;Sacrifice this token&quot; 
 				<side>front</side>
 				<type>Creature — Fish Incarnation</type>
 				<maintype>Creature</maintype>
-				<manacost>UUU</manacost>
-				<cmc>3</cmc>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
 				<pt>3/3</pt>

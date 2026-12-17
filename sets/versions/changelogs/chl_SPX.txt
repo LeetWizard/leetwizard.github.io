@@ -1,4 +1,43 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+
+
+Life Flashes, Death Lingers
+cost: {W}{B} => {1}{W}{B}
+pt: 3/2 => 3/3
+
+Masks on Blank Canvas
+rules_text: Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]
+Boast — {T}: Create a 3/3 blue Elemental creature token. Draw a card. [i](Activate only if this creature attacked this turn and only once each turn.)[/i] => Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]
+Boast — {T}: Draw a card. [i](Activate only if this creature attacked this turn and only once each turn.)[/i]
+
+Right Moment Never Comes
+rules_text: Choose one — 
+• Counter target spell. This spell deals 3 damage to that spell's controller.
+• Draw two cards, then discard a card. => Choose one — 
+• Counter target spell. Right Moment Never Comes deals 3 damage to that spell's controller.
+• Draw two cards, then discard a card.
+
+Choices Splitting Timelines
+rules_text: Flash
+Whenever you cast this spell, counter it. When you do, counter up to one target spell.
+Flying
+When this creature enters, if you cast it, return target permanent card from your graveyard to your hand. => Flash
+When you cast this spell, counter it. When you do, counter up to one target spell.
+Flying
+When this creature enters, if you cast it, return target permanent card from your graveyard to your hand.
+
+Intrusive Insight
+rules_text: Create a tapped Thesis token. If this spell was a miracle, create two of those tokens instead. [i](Theses are artifacts with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)[/i]
+Miracle {1}{UB}{UB} [i](You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)[/i] => Create a Thesis token. If this spell was a miracle, create two of those tokens instead. [i](Theses are artifacts with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)[/i]
+Miracle {1}{UB}{UB} [i](You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)[/i]
+
+Knowledge
+cost: {U}{U}{U} => {2}{U}{U}
+
+
+VERSION 8 CHANGELOG
 ====================
 
 Intrusive Insight added.
